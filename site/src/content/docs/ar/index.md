@@ -4,7 +4,7 @@ description: "Reference archive — publication is not endorsement."
 template: splash
 hero:
   title: "اشارة"
-  tagline: "421 فصلاً · 1 صفحة طباعية · 0 حاشية"
+  tagline: "421 فصلاً · 558 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/nahj-al-balagha/releases/latest/download/nahj-al-balagha-ar.epub

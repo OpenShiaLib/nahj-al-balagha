@@ -1,0 +1,22 @@
+[
+  {
+    "pattern": "^-?(قرآن|روایت)-",
+    "replacement": "\\1 ",
+    "rationale": "Remove the leading separator and put a space after the first headword."
+  },
+  {
+    "pattern": "-(قرآن|روایت)-",
+    "replacement": "؛ \\1 ",
+    "rationale": "Separate repeated citations and make each headword explicit."
+  },
+  {
+    "pattern": "(?<!\\d)-(?=\\d)",
+    "replacement": " ",
+    "rationale": "Turn a separator before a number into a space, leaving digit-digit ranges intact."
+  },
+  {
+    "pattern": "(?<=\\d)-(?=\\D)",
+    "replacement": " ",
+    "rationale": "Turn a separator after a number into a space before Persian text."
+  }
+]

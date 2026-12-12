@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "جمعی از راویان",
-  "volumes": 1
+  "volumes": 1,
+  "exports": "single"
 }
