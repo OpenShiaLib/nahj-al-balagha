@@ -410,262 +410,492 @@ orphans (reported, not invented): 0
 
 # reflow nahj-al-balagha/ar
 
-ch6: 865 + 118 chars -> one paragraph
-ch8: 923 + 128 chars -> one paragraph
-ch9: 333 + 379 chars -> one paragraph
-ch19: 298 + 647 chars -> one paragraph
-ch21: 781 + 201 chars -> one paragraph
-ch24: 339 + 90 chars -> one paragraph
-ch25: 178 + 197 chars -> one paragraph
-ch26: 78 + 50 chars -> one paragraph
-ch28: 899 + 253 chars -> one paragraph
-ch29: 973 + 147 chars -> one paragraph
-ch33: 400 + 278 chars -> one paragraph
-ch34: 936 + 131 chars -> one paragraph
-ch35: 152 + 763 chars -> one paragraph
-ch37: 165 + 243 chars -> one paragraph
-ch42: 164 + 259 chars -> one paragraph
-ch43: 73 + 661 chars -> one paragraph
-ch44: 171 + 532 chars -> one paragraph
-ch46: 163 + 397 chars -> one paragraph
-ch50: 252 + 387 chars -> one paragraph
-ch51: 170 + 165 chars -> one paragraph
-ch52: 252 + 135 chars -> one paragraph
-ch53: 76 + 389 chars -> one paragraph
-ch54: 167 + 612 chars -> one paragraph
-ch55: 74 + 286 chars -> one paragraph
-ch56: 77 + 77 chars -> one paragraph
-ch60: 62 + 309 chars -> one paragraph
-ch61: 80 + 624 chars -> one paragraph
-ch64: 414 + 68 chars -> one paragraph
-ch68: 73 + 423 chars -> one paragraph
-ch70: 236 + 193 chars -> one paragraph
-ch71: 301 + 355 chars -> one paragraph
-ch72: 394 + 469 chars -> one paragraph
-ch74: 463 + 569 chars -> one paragraph
-ch76: 292 + 437 chars -> one paragraph
-ch79: 150 + 850 chars -> one paragraph
-ch83: 992 + 136 chars -> one paragraph
-ch85: 76 + 1007 chars -> one paragraph
-ch86: 950 + 63 chars -> one paragraph
-ch88: 336 + 586 chars -> one paragraph
-ch91: 86 + 76 chars -> one paragraph
-ch92: 68 + 224 chars -> one paragraph
-ch95: 332 + 270 chars -> one paragraph
-ch97: 270 + 782 chars -> one paragraph
-ch98: 324 + 41 chars -> one paragraph
-ch99: 158 + 89 chars -> one paragraph
-ch100: 314 + 375 chars -> one paragraph
-ch101: 303 + 285 chars -> one paragraph
-ch103: 666 + 254 chars -> one paragraph
-ch105: 135 + 420 chars -> one paragraph
-ch109: 1035 + 143 chars -> one paragraph
-ch110: 98 + 663 chars -> one paragraph
-ch112: 74 + 133 chars -> one paragraph
-ch118: 540 + 538 chars -> one paragraph
-ch120: 602 + 174 chars -> one paragraph
-ch121: 506 + 162 chars -> one paragraph
-ch124: 73 + 420 chars -> one paragraph
-ch129: 379 + 164 chars -> one paragraph
-ch132: 169 + 956 chars -> one paragraph
-ch133: 77 + 245 chars -> one paragraph
-ch135: 172 + 96 chars -> one paragraph
-ch136: 84 + 476 chars -> one paragraph
-ch138: 517 + 164 chars -> one paragraph
-ch139: 301 + 251 chars -> one paragraph
-ch141: 79 + 235 chars -> one paragraph
-ch144: 343 + 85 chars -> one paragraph
-ch145: 602 + 188 chars -> one paragraph
-ch149: 526 + 157 chars -> one paragraph
-ch153: 187 + 307 chars -> one paragraph
-ch155: 88 + 811 chars -> one paragraph
-ch156: 609 + 257 chars -> one paragraph
-ch157: 476 + 115 chars -> one paragraph
-ch160: 76 + 446 chars -> one paragraph
-ch161: 919 + 211 chars -> one paragraph
-ch165: 389 + 276 chars -> one paragraph
-ch166: 90 + 982 chars -> one paragraph
-ch167: 167 + 716 chars -> one paragraph
-ch168: 218 + 73 chars -> one paragraph
-ch170: 246 + 544 chars -> one paragraph
-ch171: 743 + 320 chars -> one paragraph
-ch172: 647 + 320 chars -> one paragraph
-ch174: 736 + 65 chars -> one paragraph
-ch175: 808 + 182 chars -> one paragraph
-ch176: 80 + 967 chars -> one paragraph
-ch179: 74 + 677 chars -> one paragraph
-ch182: 89 + 354 chars -> one paragraph
-ch183: 464 + 274 chars -> one paragraph
-ch186: 83 + 510 chars -> one paragraph
-ch187: 630 + 334 chars -> one paragraph
-ch188: 770 + 134 chars -> one paragraph
-ch191: 262 + 157 chars -> one paragraph
-ch193: 360 + 117 chars -> one paragraph
-ch197: 236 + 133 chars -> one paragraph
-ch200: 307 + 581 chars -> one paragraph
-ch203: 80 + 273 chars -> one paragraph
-ch205: 334 + 783 chars -> one paragraph
-ch207: 970 + 164 chars -> one paragraph
-ch208: 483 + 141 chars -> one paragraph
-ch209: 80 + 275 chars -> one paragraph
-ch214: 83 + 81 chars -> one paragraph
-ch215: 249 + 171 chars -> one paragraph
-ch217: 167 + 744 chars -> one paragraph
-ch218: 592 + 535 chars -> one paragraph
-ch223: 545 + 274 chars -> one paragraph
-ch228: 248 + 82 chars -> one paragraph
-ch230: 451 + 245 chars -> one paragraph
-ch231: 681 + 189 chars -> one paragraph
-ch233: 181 + 1010 chars -> one paragraph
-ch234: 54 + 553 chars -> one paragraph
-ch236: 365 + 614 chars -> one paragraph
-ch237: 160 + 280 chars -> one paragraph
-ch239: 260 + 725 chars -> one paragraph
-ch240: 340 + 138 chars -> one paragraph
-ch242: 82 + 265 chars -> one paragraph
-ch243: 544 + 378 chars -> one paragraph
-ch244: 82 + 652 chars -> one paragraph
-ch245: 132 + 202 chars -> one paragraph
-ch246: 883 + 170 chars -> one paragraph
-ch248: 171 + 315 chars -> one paragraph
-ch249: 405 + 86 chars -> one paragraph
-ch251: 169 + 508 chars -> one paragraph
-ch253: 170 + 167 chars -> one paragraph
-ch259: 54 + 235 chars -> one paragraph
-ch261: 449 + 255 chars -> one paragraph
-ch262: 198 + 220 chars -> one paragraph
-ch263: 501 + 448 chars -> one paragraph
-ch264: 726 + 254 chars -> one paragraph
-ch266: 272 + 411 chars -> one paragraph
-ch269: 67 + 401 chars -> one paragraph
-ch274: 100 + 595 chars -> one paragraph
-ch279: 154 + 140 chars -> one paragraph
-ch280: 145 + 216 chars -> one paragraph
-ch282: 140 + 457 chars -> one paragraph
-ch285: 505 + 51 chars -> one paragraph
-ch286: 850 + 232 chars -> one paragraph
-ch288: 768 + 23 chars -> one paragraph
-ch290: 193 + 106 chars -> one paragraph
-ch291: 357 + 244 chars -> one paragraph
-ch294: 662 + 272 chars -> one paragraph
-ch295: 849 + 239 chars -> one paragraph
-ch298: 70 + 550 chars -> one paragraph
-ch299: 461 + 297 chars -> one paragraph
-ch301: 966 + 102 chars -> one paragraph
-ch302: 89 + 811 chars -> one paragraph
-ch303: 333 + 195 chars -> one paragraph
-ch306: 135 + 360 chars -> one paragraph
-ch308: 219 + 339 chars -> one paragraph
-ch313: 669 + 373 chars -> one paragraph
-ch314: 253 + 734 chars -> one paragraph
-ch315: 520 + 396 chars -> one paragraph
-ch316: 98 + 196 chars -> one paragraph
-ch317: 1004 + 85 chars -> one paragraph
-ch318: 115 + 667 chars -> one paragraph
-ch319: 405 + 110 chars -> one paragraph
-ch324: 466 + 405 chars -> one paragraph
-ch327: 75 + 536 chars -> one paragraph
-ch329: 258 + 472 chars -> one paragraph
-ch331: 165 + 601 chars -> one paragraph
-ch334: 110 + 147 chars -> one paragraph
-ch345: 493 + 166 chars -> one paragraph
-ch348: 151 + 497 chars -> one paragraph
-ch350: 203 + 150 chars -> one paragraph
-ch354: 52 + 216 chars -> one paragraph
-ch366: 52 + 112 chars -> one paragraph
-ch371: 57 + 98 chars -> one paragraph
-ch372: 128 + 148 chars -> one paragraph
-ch380: 60 + 103 chars -> one paragraph
-ch383: 109 + 180 chars -> one paragraph
-ch384: 145 + 460 chars -> one paragraph
-ch388: 57 + 127 chars -> one paragraph
-ch398: 41 + 183 chars -> one paragraph
-ch401: 369 + 132 chars -> one paragraph
-ch403: 67 + 205 chars -> one paragraph
-ch405: 59 + 124 chars -> one paragraph
-ch410: 502 + 249 chars -> one paragraph
-ch411: 57 + 226 chars -> one paragraph
-ch414: 140 + 87 chars -> one paragraph
-ch416: 43 + 54 chars -> one paragraph
-ch418: 128 + 167 chars -> one paragraph
+ch1: 726 + 271 chars -> one paragraph, pages [34]
+ch1: 271 + 891 chars -> one paragraph
+ch1: 891 + 53 chars -> one paragraph, pages [35]
+ch1: 53 + 52 chars -> one paragraph
+ch1: 52 + 1008 chars -> one paragraph
+ch1: 1008 + 1287 chars -> one paragraph, pages [36]
+ch3: 839 + 446 chars -> one paragraph, pages [40]
+ch4: 950 + 549 chars -> one paragraph, pages [41]
+ch5: 865 + 118 chars -> one paragraph, pages [42]
+ch6: 1251 + 489 chars -> one paragraph, pages [43]
+ch7: 923 + 128 chars -> one paragraph, pages [44]
+ch9: 333 + 379 chars -> one paragraph, pages [45]
+ch11: 1182 + 406 chars -> one paragraph, pages [47]
+ch15: 601 + 725 chars -> one paragraph, pages [49]
+ch16: 488 + 467 chars -> one paragraph, pages [50]
+ch16: 467 + 505 chars -> one paragraph
+ch28: 298 + 647 chars -> one paragraph, pages [56]
+ch31: 781 + 201 chars -> one paragraph, pages [58]
+ch35: 718 + 706 chars -> one paragraph, pages [60]
+ch37: 339 + 90 chars -> one paragraph, pages [61]
+ch39: 178 + 197 chars -> one paragraph, pages [62]
+ch41: 78 + 50 chars -> one paragraph, pages [63]
+ch47: 899 + 253 chars -> one paragraph, pages [65]
+ch48: 973 + 147 chars -> one paragraph, pages [66]
+ch50: 117 + 29 chars -> one paragraph, pages [67]
+ch50: 29 + 84 chars -> one paragraph
+ch50: 84 + 714 chars -> one paragraph
+ch50: 714 + 75 chars -> one paragraph
+ch50: 75 + 28 chars -> one paragraph
+ch50: 316 + 26 chars -> one paragraph
+ch56: 589 + 937 chars -> one paragraph, pages [70]
+ch57: 400 + 278 chars -> one paragraph, pages [71]
+ch58: 936 + 131 chars -> one paragraph, pages [72]
+ch59: 152 + 763 chars -> one paragraph, pages [73]
+ch64: 165 + 243 chars -> one paragraph, pages [75]
+ch64: 243 + 502 chars -> one paragraph
+ch72: 1184 + 83 chars -> one paragraph, pages [79]
+ch76: 164 + 259 chars -> one paragraph, pages [80]
+ch76: 259 + 86 chars -> one paragraph
+ch78: 73 + 661 chars -> one paragraph, pages [81]
+ch80: 171 + 532 chars -> one paragraph, pages [82]
+ch83: 163 + 397 chars -> one paragraph, pages [84]
+ch92: 252 + 387 chars -> one paragraph, pages [88]
+ch94: 170 + 165 chars -> one paragraph, pages [89]
+ch97: 252 + 135 chars -> one paragraph, pages [90]
+ch100: 76 + 389 chars -> one paragraph, pages [91]
+ch102: 167 + 612 chars -> one paragraph, pages [92]
+ch104: 74 + 286 chars -> one paragraph, pages [93]
+ch106: 77 + 77 chars -> one paragraph, pages [94]
+ch113: 62 + 309 chars -> one paragraph, pages [98]
+ch115: 80 + 624 chars -> one paragraph, pages [99]
+ch121: 414 + 68 chars -> one paragraph, pages [102]
+ch129: 73 + 423 chars -> one paragraph, pages [106]
+ch134: 236 + 193 chars -> one paragraph, pages [108]
+ch136: 301 + 355 chars -> one paragraph, pages [109]
+ch138: 394 + 469 chars -> one paragraph, pages [110]
+ch139: 924 + 881 chars -> one paragraph, pages [111]
+ch140: 463 + 569 chars -> one paragraph, pages [112]
+ch142: 314 + 1273 chars -> one paragraph, pages [113]
+ch142: 1273 + 1002 chars -> one paragraph, pages [114]
+ch144: 292 + 437 chars -> one paragraph, pages [116]
+ch147: 263 + 1519 chars -> one paragraph, pages [117]
+ch147: 1519 + 237 chars -> one paragraph, pages [118]
+ch148: 985 + 495 chars -> one paragraph, pages [119]
+ch150: 150 + 850 chars -> one paragraph, pages [120]
+ch153: 74 + 1275 chars -> one paragraph, pages [122]
+ch154: 75 + 1284 chars -> one paragraph, pages [123]
+ch156: 992 + 136 chars -> one paragraph, pages [125]
+ch157: 1233 + 1520 chars -> one paragraph, pages [126]
+ch157: 1520 + 190 chars -> one paragraph, pages [127]
+ch157: 190 + 963 chars -> one paragraph
+ch158: 76 + 1007 chars -> one paragraph, pages [128]
+ch159: 306 + 1390 chars -> one paragraph, pages [129]
+ch159: 1390 + 496 chars -> one paragraph, pages [130]
+ch159: 496 + 950 chars -> one paragraph
+ch159: 950 + 63 chars -> one paragraph, pages [131]
+ch159: 63 + 1003 chars -> one paragraph
+ch160: 295 + 1367 chars -> one paragraph, pages [132]
+ch160: 1367 + 1445 chars -> one paragraph, pages [133]
+ch160: 1445 + 1369 chars -> one paragraph, pages [134]
+ch160: 1369 + 1002 chars -> one paragraph, pages [135]
+ch161: 336 + 586 chars -> one paragraph, pages [136]
+ch163: 1186 + 1033 chars -> one paragraph, pages [138]
+ch165: 86 + 76 chars -> one paragraph, pages [139]
+ch168: 68 + 224 chars -> one paragraph, pages [140]
+ch174: 647 + 880 chars -> one paragraph, pages [142]
+ch174: 880 + 38 chars -> one paragraph
+ch174: 38 + 403 chars -> one paragraph
+ch176: 332 + 270 chars -> one paragraph, pages [144]
+ch177: 938 + 689 chars -> one paragraph, pages [145]
+ch177: 689 + 148 chars -> one paragraph
+ch178: 270 + 782 chars -> one paragraph, pages [146]
+ch179: 324 + 41 chars -> one paragraph, pages [147]
+ch179: 41 + 847 chars -> one paragraph
+ch181: 158 + 89 chars -> one paragraph, pages [148]
+ch184: 314 + 375 chars -> one paragraph, pages [149]
+ch186: 303 + 285 chars -> one paragraph, pages [150]
+ch190: 666 + 254 chars -> one paragraph, pages [152]
+ch194: 135 + 420 chars -> one paragraph, pages [154]
+ch200: 948 + 1389 chars -> one paragraph, pages [157]
+ch200: 1389 + 34 chars -> one paragraph, pages [158]
+ch202: 1035 + 143 chars -> one paragraph, pages [159]
+ch204: 412 + 1432 chars -> one paragraph, pages [160]
+ch204: 1432 + 98 chars -> one paragraph
+ch204: 98 + 663 chars -> one paragraph, pages [161]
+ch205: 703 + 589 chars -> one paragraph, pages [162]
+ch207: 74 + 133 chars -> one paragraph, pages [163]
+ch211: 733 + 1403 chars -> one paragraph, pages [165]
+ch211: 1403 + 1435 chars -> one paragraph, pages [166]
+ch211: 1435 + 191 chars -> one paragraph, pages [167]
+ch213: 347 + 1488 chars -> one paragraph, pages [168]
+ch214: 1183 + 1512 chars -> one paragraph, pages [170]
+ch214: 1512 + 769 chars -> one paragraph, pages [171]
+ch215: 463 + 1307 chars -> one paragraph, pages [172]
+ch217: 540 + 538 chars -> one paragraph, pages [174]
+ch220: 602 + 174 chars -> one paragraph, pages [176]
+ch220: 174 + 404 chars -> one paragraph
+ch221: 506 + 162 chars -> one paragraph, pages [177]
+ch222: 832 + 546 chars -> one paragraph, pages [178]
+ch223: 528 + 1251 chars -> one paragraph, pages [179]
+ch224: 73 + 420 chars -> one paragraph, pages [180]
+ch224: 420 + 187 chars -> one paragraph
+ch225: 551 + 1231 chars -> one paragraph, pages [181]
+ch226: 1296 + 276 chars -> one paragraph, pages [183]
+ch226: 276 + 38 chars -> one paragraph
+ch226: 38 + 15 chars -> one paragraph
+ch228: 1183 + 749 chars -> one paragraph, pages [185]
+ch229: 379 + 164 chars -> one paragraph, pages [186]
+ch231: 1279 + 155 chars -> one paragraph, pages [188]
+ch233: 169 + 956 chars -> one paragraph, pages [189]
+ch235: 77 + 245 chars -> one paragraph, pages [190]
+ch241: 172 + 96 chars -> one paragraph, pages [192]
+ch243: 84 + 476 chars -> one paragraph, pages [193]
+ch247: 517 + 164 chars -> one paragraph, pages [195]
+ch249: 301 + 251 chars -> one paragraph, pages [196]
+ch249: 251 + 613 chars -> one paragraph
+ch252: 79 + 235 chars -> one paragraph, pages [198]
+ch252: 235 + 63 chars -> one paragraph
+ch252: 63 + 59 chars -> one paragraph
+ch256: 1144 + 841 chars -> one paragraph, pages [200]
+ch258: 343 + 85 chars -> one paragraph, pages [201]
+ch260: 602 + 188 chars -> one paragraph, pages [202]
+ch264: 1166 + 139 chars -> one paragraph, pages [204]
+ch267: 447 + 854 chars -> one paragraph, pages [205]
+ch268: 526 + 157 chars -> one paragraph, pages [206]
+ch268: 157 + 259 chars -> one paragraph
+ch270: 1115 + 204 chars -> one paragraph, pages [208]
+ch274: 187 + 307 chars -> one paragraph, pages [210]
+ch275: 1086 + 517 chars -> one paragraph, pages [211]
+ch275: 517 + 503 chars -> one paragraph
+ch277: 88 + 811 chars -> one paragraph, pages [212]
+ch278: 609 + 257 chars -> one paragraph, pages [213]
+ch281: 476 + 115 chars -> one paragraph, pages [214]
+ch282: 1104 + 321 chars -> one paragraph, pages [215]
+ch283: 666 + 891 chars -> one paragraph, pages [216]
+ch285: 76 + 446 chars -> one paragraph, pages [217]
+ch286: 919 + 211 chars -> one paragraph, pages [218]
+ch286: 211 + 523 chars -> one paragraph
+ch290: 639 + 116 chars -> one paragraph, pages [220]
+ch290: 116 + 1078 chars -> one paragraph
+ch290: 1078 + 86 chars -> one paragraph
+ch291: 1216 + 1078 chars -> one paragraph, pages [222]
+ch291: 1078 + 132 chars -> one paragraph, pages [223]
+ch294: 389 + 276 chars -> one paragraph, pages [224]
+ch298: 90 + 982 chars -> one paragraph, pages [225]
+ch299: 167 + 716 chars -> one paragraph, pages [226]
+ch301: 218 + 73 chars -> one paragraph, pages [227]
+ch304: 145 + 1423 chars -> one paragraph, pages [228]
+ch304: 1423 + 888 chars -> one paragraph, pages [229]
+ch306: 246 + 544 chars -> one paragraph, pages [230]
+ch307: 743 + 320 chars -> one paragraph, pages [231]
+ch308: 647 + 320 chars -> one paragraph, pages [232]
+ch310: 799 + 442 chars -> one paragraph, pages [233]
+ch311: 736 + 65 chars -> one paragraph, pages [234]
+ch311: 65 + 204 chars -> one paragraph
+ch312: 808 + 182 chars -> one paragraph, pages [235]
+ch312: 182 + 989 chars -> one paragraph
+ch314: 80 + 967 chars -> one paragraph, pages [236]
+ch315: 361 + 1374 chars -> one paragraph, pages [237]
+ch315: 1374 + 1393 chars -> one paragraph, pages [238]
+ch321: 74 + 677 chars -> one paragraph, pages [241]
+ch326: 89 + 354 chars -> one paragraph, pages [244]
+ch328: 464 + 274 chars -> one paragraph, pages [245]
+ch328: 274 + 44 chars -> one paragraph
+ch328: 44 + 40 chars -> one paragraph
+ch339: 83 + 510 chars -> one paragraph, pages [248]
+ch339: 510 + 207 chars -> one paragraph
+ch339: 207 + 120 chars -> one paragraph
+ch340: 630 + 334 chars -> one paragraph, pages [249]
+ch341: 770 + 134 chars -> one paragraph, pages [250]
+ch346: 262 + 157 chars -> one paragraph, pages [253]
+ch347: 1280 + 181 chars -> one paragraph, pages [254]
+ch349: 360 + 117 chars -> one paragraph, pages [255]
+ch354: 325 + 1276 chars -> one paragraph, pages [257]
+ch356: 551 + 718 chars -> one paragraph, pages [259]
+ch357: 236 + 133 chars -> one paragraph, pages [260]
+ch360: 83 + 1343 chars -> one paragraph, pages [261]
+ch362: 421 + 588 chars -> one paragraph, pages [263]
+ch362: 588 + 247 chars -> one paragraph
+ch362: 247 + 457 chars -> one paragraph
+ch362: 457 + 923 chars -> one paragraph, pages [264]
+ch362: 923 + 151 chars -> one paragraph
+ch362: 151 + 423 chars -> one paragraph
+ch364: 307 + 581 chars -> one paragraph, pages [266]
+ch365: 877 + 1318 chars -> one paragraph, pages [267]
+ch365: 1318 + 663 chars -> one paragraph, pages [268]
+ch369: 80 + 273 chars -> one paragraph, pages [270]
+ch370: 1108 + 347 chars -> one paragraph, pages [271]
+ch372: 334 + 783 chars -> one paragraph, pages [272]
+ch373: 336 + 1469 chars -> one paragraph, pages [273]
+ch373: 1469 + 1626 chars -> one paragraph, pages [274]
+ch373: 1626 + 1476 chars -> one paragraph, pages [275]
+ch373: 1476 + 209 chars -> one paragraph, pages [276]
+ch373: 209 + 1260 chars -> one paragraph
+ch373: 1260 + 117 chars -> one paragraph, pages [277]
+ch374: 970 + 164 chars -> one paragraph, pages [278]
+ch377: 483 + 141 chars -> one paragraph, pages [279]
+ch381: 80 + 275 chars -> one paragraph, pages [280]
+ch387: 931 + 1407 chars -> one paragraph, pages [282]
+ch387: 1407 + 296 chars -> one paragraph, pages [283]
+ch390: 1418 + 981 chars -> one paragraph, pages [285]
+ch391: 83 + 81 chars -> one paragraph, pages [286]
+ch393: 249 + 171 chars -> one paragraph, pages [287]
+ch395: 481 + 1420 chars -> one paragraph, pages [288]
+ch395: 1420 + 445 chars -> one paragraph, pages [289]
+ch397: 167 + 744 chars -> one paragraph, pages [290]
+ch398: 592 + 535 chars -> one paragraph, pages [291]
+ch399: 727 + 1094 chars -> one paragraph, pages [292]
+ch400: 248 + 1406 chars -> one paragraph, pages [293]
+ch400: 1406 + 435 chars -> one paragraph, pages [294]
+ch403: 724 + 1484 chars -> one paragraph, pages [296]
+ch403: 1484 + 690 chars -> one paragraph, pages [297]
+ch404: 545 + 274 chars -> one paragraph, pages [298]
+ch406: 167 + 1449 chars -> one paragraph, pages [299]
+ch406: 1449 + 366 chars -> one paragraph, pages [300]
+ch407: 873 + 1379 chars -> one paragraph, pages [301]
+ch407: 1379 + 1300 chars -> one paragraph, pages [302]
+ch408: 1448 + 1340 chars -> one paragraph, pages [304]
+ch408: 1340 + 1293 chars -> one paragraph, pages [305]
+ch408: 1293 + 830 chars -> one paragraph, pages [306]
+ch408: 830 + 83 chars -> one paragraph
+ch408: 83 + 331 chars -> one paragraph
+ch409: 1134 + 471 chars -> one paragraph, pages [308]
+ch412: 248 + 82 chars -> one paragraph, pages [309]
+ch413: 1110 + 351 chars -> one paragraph, pages [310]
+ch416: 451 + 245 chars -> one paragraph, pages [311]
+ch417: 681 + 189 chars -> one paragraph, pages [312]
+ch419: 411 + 1072 chars -> one paragraph, pages [313]
+ch420: 181 + 1010 chars -> one paragraph, pages [314]
+ch420: 1010 + 218 chars -> one paragraph
+ch421: 54 + 553 chars -> one paragraph, pages [315]
+ch422: 635 + 764 chars -> one paragraph, pages [316]
+ch424: 365 + 614 chars -> one paragraph, pages [317]
+ch426: 160 + 280 chars -> one paragraph, pages [318]
+ch430: 260 + 725 chars -> one paragraph, pages [320]
+ch431: 340 + 138 chars -> one paragraph, pages [321]
+ch433: 149 + 1070 chars -> one paragraph, pages [322]
+ch436: 82 + 265 chars -> one paragraph, pages [324]
+ch437: 544 + 378 chars -> one paragraph, pages [325]
+ch439: 82 + 652 chars -> one paragraph, pages [326]
+ch441: 132 + 202 chars -> one paragraph, pages [327]
+ch442: 883 + 170 chars -> one paragraph, pages [328]
+ch443: 972 + 277 chars -> one paragraph, pages [329]
+ch445: 171 + 315 chars -> one paragraph, pages [330]
+ch447: 405 + 86 chars -> one paragraph, pages [331]
+ch451: 169 + 508 chars -> one paragraph, pages [333]
+ch452: 919 + 331 chars -> one paragraph, pages [334]
+ch452: 331 + 638 chars -> one paragraph
+ch452: 638 + 132 chars -> one paragraph
+ch452: 132 + 347 chars -> one paragraph
+ch452: 347 + 26 chars -> one paragraph, pages [335]
+ch452: 26 + 698 chars -> one paragraph
+ch452: 698 + 719 chars -> one paragraph
+ch454: 170 + 167 chars -> one paragraph, pages [337]
+ch457: 1056 + 1293 chars -> one paragraph, pages [339]
+ch457: 1293 + 1328 chars -> one paragraph, pages [340]
+ch457: 1328 + 1411 chars -> one paragraph, pages [341]
+ch458: 1284 + 1295 chars -> one paragraph, pages [343]
+ch459: 1128 + 1441 chars -> one paragraph, pages [345]
+ch459: 1441 + 189 chars -> one paragraph, pages [346]
+ch460: 689 + 1095 chars -> one paragraph, pages [347]
+ch461: 54 + 235 chars -> one paragraph, pages [348]
+ch462: 780 + 696 chars -> one paragraph, pages [349]
+ch463: 449 + 255 chars -> one paragraph, pages [350]
+ch465: 198 + 220 chars -> one paragraph, pages [351]
+ch467: 501 + 448 chars -> one paragraph, pages [352]
+ch468: 726 + 254 chars -> one paragraph, pages [353]
+ch473: 272 + 411 chars -> one paragraph, pages [355]
+ch478: 67 + 401 chars -> one paragraph, pages [358]
+ch480: 71 + 216 chars -> one paragraph, pages [359]
+ch480: 216 + 97 chars -> one paragraph
+ch484: 721 + 53 chars -> one paragraph, pages [365]
+ch484: 53 + 138 chars -> one paragraph
+ch484: 138 + 1229 chars -> one paragraph
+ch487: 100 + 595 chars -> one paragraph, pages [367]
+ch490: 559 + 997 chars -> one paragraph, pages [369]
+ch491: 153 + 1213 chars -> one paragraph, pages [370]
+ch491: 1213 + 348 chars -> one paragraph, pages [371]
+ch494: 154 + 140 chars -> one paragraph, pages [373]
+ch496: 145 + 216 chars -> one paragraph, pages [374]
+ch498: 273 + 966 chars -> one paragraph, pages [375]
+ch499: 140 + 457 chars -> one paragraph, pages [376]
+ch499: 457 + 67 chars -> one paragraph
+ch504: 505 + 51 chars -> one paragraph, pages [379]
+ch504: 51 + 29 chars -> one paragraph
+ch505: 850 + 232 chars -> one paragraph, pages [380]
+ch506: 833 + 1602 chars -> one paragraph, pages [381]
+ch506: 1602 + 24 chars -> one paragraph, pages [382]
+ch506: 24 + 240 chars -> one paragraph
+ch507: 768 + 23 chars -> one paragraph, pages [383]
+ch507: 23 + 394 chars -> one paragraph
+ch508: 911 + 1424 chars -> one paragraph, pages [384]
+ch508: 1424 + 92 chars -> one paragraph, pages [385]
+ch508: 92 + 410 chars -> one paragraph
+ch509: 499 + 837 chars -> one paragraph, pages [386]
+ch509: 837 + 543 chars -> one paragraph
+ch509: 543 + 1135 chars -> one paragraph, pages [387]
+ch509: 1135 + 39 chars -> one paragraph
+ch509: 39 + 78 chars -> one paragraph
+ch509: 78 + 909 chars -> one paragraph, pages [388]
+ch509: 909 + 39 chars -> one paragraph
+ch509: 39 + 193 chars -> one paragraph
+ch509: 193 + 106 chars -> one paragraph, pages [389]
+ch509: 106 + 39 chars -> one paragraph
+ch509: 39 + 451 chars -> one paragraph
+ch510: 357 + 244 chars -> one paragraph, pages [390]
+ch512: 18 + 1008 chars -> one paragraph
+ch512: 1008 + 1079 chars -> one paragraph, pages [392]
+ch512: 1079 + 230 chars -> one paragraph
+ch512: 230 + 1432 chars -> one paragraph, pages [393]
+ch512: 1432 + 1440 chars -> one paragraph, pages [394]
+ch512: 1440 + 1415 chars -> one paragraph, pages [395]
+ch512: 1415 + 1261 chars -> one paragraph, pages [396]
+ch512: 1261 + 1243 chars -> one paragraph, pages [397]
+ch512: 1243 + 1262 chars -> one paragraph, pages [398]
+ch512: 1262 + 1467 chars -> one paragraph, pages [399]
+ch512: 1467 + 576 chars -> one paragraph, pages [400]
+ch513: 662 + 272 chars -> one paragraph, pages [401]
+ch514: 849 + 239 chars -> one paragraph, pages [402]
+ch515: 1116 + 202 chars -> one paragraph, pages [403]
+ch515: 202 + 31 chars -> one paragraph
+ch515: 31 + 50 chars -> one paragraph
+ch515: 50 + 32 chars -> one paragraph
+ch515: 32 + 35 chars -> one paragraph
+ch515: 35 + 31 chars -> one paragraph
+ch515: 31 + 1012 chars -> one paragraph
+ch515: 1012 + 234 chars -> one paragraph, pages [404]
+ch515: 234 + 28 chars -> one paragraph
+ch515: 28 + 1139 chars -> one paragraph
+ch515: 1139 + 294 chars -> one paragraph, pages [405]
+ch519: 70 + 550 chars -> one paragraph, pages [407]
+ch519: 550 + 31 chars -> one paragraph
+ch519: 31 + 37 chars -> one paragraph
+ch520: 461 + 297 chars -> one paragraph, pages [408]
+ch522: 966 + 102 chars -> one paragraph, pages [410]
+ch522: 102 + 80 chars -> one paragraph
+ch522: 80 + 74 chars -> one paragraph
+ch524: 89 + 811 chars -> one paragraph, pages [411]
+ch525: 333 + 195 chars -> one paragraph, pages [412]
+ch527: 248 + 1543 chars -> one paragraph, pages [413]
+ch527: 1543 + 566 chars -> one paragraph, pages [414]
+ch530: 135 + 360 chars -> one paragraph, pages [416]
+ch531: 303 + 1275 chars -> one paragraph, pages [417]
+ch531: 1275 + 348 chars -> one paragraph, pages [418]
+ch531: 348 + 81 chars -> one paragraph
+ch531: 81 + 968 chars -> one paragraph
+ch531: 968 + 125 chars -> one paragraph, pages [419]
+ch531: 125 + 38 chars -> one paragraph
+ch531: 38 + 1082 chars -> one paragraph
+ch531: 1082 + 798 chars -> one paragraph, pages [420]
+ch532: 219 + 339 chars -> one paragraph, pages [421]
+ch533: 525 + 651 chars -> one paragraph, pages [422]
+ch533: 651 + 366 chars -> one paragraph
+ch537: 1238 + 126 chars -> one paragraph, pages [426]
+ch539: 127 + 551 chars -> one paragraph, pages [427]
+ch539: 551 + 844 chars -> one paragraph
+ch539: 844 + 1380 chars -> one paragraph, pages [428]
+ch539: 1380 + 629 chars -> one paragraph, pages [429]
+ch539: 629 + 34 chars -> one paragraph
+ch539: 34 + 31 chars -> one paragraph
+ch539: 31 + 661 chars -> one paragraph
+ch539: 661 + 1349 chars -> one paragraph, pages [430]
+ch539: 1349 + 1376 chars -> one paragraph, pages [431]
+ch539: 1376 + 1505 chars -> one paragraph, pages [432]
+ch539: 1505 + 1372 chars -> one paragraph, pages [433]
+ch539: 1372 + 1355 chars -> one paragraph, pages [434]
+ch539: 1355 + 60 chars -> one paragraph, pages [435]
+ch539: 60 + 1397 chars -> one paragraph
+ch539: 1397 + 1456 chars -> one paragraph, pages [436]
+ch539: 1456 + 1412 chars -> one paragraph, pages [437]
+ch539: 1412 + 1352 chars -> one paragraph, pages [438]
+ch539: 1352 + 1345 chars -> one paragraph, pages [439]
+ch539: 1345 + 1197 chars -> one paragraph, pages [440]
+ch539: 1197 + 1435 chars -> one paragraph, pages [441]
+ch539: 1435 + 1392 chars -> one paragraph, pages [442]
+ch539: 1392 + 960 chars -> one paragraph, pages [443]
+ch539: 960 + 382 chars -> one paragraph
+ch539: 382 + 351 chars -> one paragraph, pages [444]
+ch539: 351 + 58 chars -> one paragraph
+ch539: 58 + 120 chars -> one paragraph
+ch539: 120 + 669 chars -> one paragraph
+ch539: 669 + 373 chars -> one paragraph, pages [445]
+ch539: 373 + 576 chars -> one paragraph
+ch540: 253 + 734 chars -> one paragraph, pages [446]
+ch541: 520 + 396 chars -> one paragraph, pages [447]
+ch543: 98 + 196 chars -> one paragraph, pages [448]
+ch544: 1004 + 85 chars -> one paragraph, pages [449]
+ch546: 115 + 667 chars -> one paragraph, pages [450]
+ch547: 405 + 110 chars -> one paragraph, pages [451]
+ch548: 893 + 1149 chars -> one paragraph, pages [452]
+ch550: 911 + 880 chars -> one paragraph, pages [455]
+ch551: 143 + 1119 chars -> one paragraph, pages [456]
+ch553: 466 + 405 chars -> one paragraph, pages [458]
+ch555: 1206 + 959 chars -> one paragraph, pages [460]
+ch555: 959 + 279 chars -> one paragraph
+ch557: 75 + 536 chars -> one paragraph, pages [462]
+ch560: 258 + 472 chars -> one paragraph, pages [464]
+ch564: 165 + 601 chars -> one paragraph, pages [466]
+ch572: 110 + 147 chars -> one paragraph, pages [470]
+ch597: 1437 + 650 chars -> one paragraph, pages [474]
+ch643: 493 + 166 chars -> one paragraph, pages [481]
+ch659: 151 + 497 chars -> one paragraph, pages [484]
+ch668: 203 + 150 chars -> one paragraph, pages [486]
+ch686: 52 + 216 chars -> one paragraph, pages [490]
+ch686: 216 + 102 chars -> one paragraph
+ch697: 430 + 1002 chars -> one paragraph, pages [493]
+ch713: 329 + 1254 chars -> one paragraph, pages [496]
+ch713: 1254 + 379 chars -> one paragraph, pages [497]
+ch713: 379 + 509 chars -> one paragraph
+ch716: 209 + 1491 chars -> one paragraph, pages [498]
+ch716: 1491 + 187 chars -> one paragraph, pages [499]
+ch756: 34 + 54 chars -> one paragraph
+ch756: 54 + 55 chars -> one paragraph
+ch760: 52 + 112 chars -> one paragraph, pages [504]
+ch795: 57 + 98 chars -> one paragraph, pages [509]
+ch800: 128 + 148 chars -> one paragraph, pages [510]
+ch835: 60 + 103 chars -> one paragraph, pages [520]
+ch835: 103 + 20 chars -> one paragraph
+ch837: 165 + 32 chars -> one paragraph
+ch846: 109 + 180 chars -> one paragraph, pages [523]
+ch846: 180 + 519 chars -> one paragraph
+ch849: 145 + 460 chars -> one paragraph, pages [524]
+ch849: 460 + 22 chars -> one paragraph
+ch871: 57 + 127 chars -> one paragraph, pages [528]
+ch935: 41 + 183 chars -> one paragraph, pages [538]
+ch947: 369 + 132 chars -> one paragraph, pages [541]
+ch953: 67 + 205 chars -> one paragraph, pages [543]
+ch964: 59 + 124 chars -> one paragraph, pages [545]
+ch993: 502 + 249 chars -> one paragraph, pages [550]
+ch998: 57 + 226 chars -> one paragraph, pages [551]
+ch1015: 140 + 87 chars -> one paragraph, pages [554]
+ch1031: 43 + 54 chars -> one paragraph, pages [556]
+ch1031: 54 + 62 chars -> one paragraph
+ch1031: 62 + 15 chars -> one paragraph
+ch1044: 128 + 167 chars -> one paragraph, pages [558]
 
-merged: 178
-left alone: 77
-  suspect ch4: join 1285 > 1200 | …قَد جَزّأَهُ وَ مَن جَزّأَهُ فَقَد جَهِلَهُ وَ مَن | جَهِلَهُ فَقَد أَشَارَ إِلَیهِ وَ مَن أَشَارَ إِلَ…
-  suspect ch5: join 1499 > 1200 | …ارِ وَ إِثَارَةِ مَوجِ البِحَارِ فَمَخَضَتهُ مَخضَ | السّقَاءِ وَ عَصَفَت بِهِ عَصفَهَا بِالفَضَاءِ تَر…
-  suspect ch7: join 1740 > 1200 | …کَ مِنَ المُنظَرِینَ إِلی یَومِ الوَقتِ المَعلُومِ | ثُمّ أَسکَنَ سُبحَانَهُ آدَمَ دَاراً أَرغَدَ فِیهَ…
-  suspect ch11: join 1588 > 1200 | …َت دَعَائِمُهُ وَ تَنَکّرَت مَعَالِمُهُ وَ دَرَسَت | سُبُلُهُ وَ عَفَت شُرُکُهُ أَطَاعُوا الشّیطَانَ فَ…
-  suspect ch13: join 1326 > 1200 | … الصّعبَةِ إِن أَشنَقَ لَهَا خَرَمَ وَ إِن أَسلَسَ | لَهَا تَقَحّمَ فمَنُیِ‌َ النّاسُ لَعَمرُ اللّهِ بِ…
-  suspect ch23: join 1424 > 1200 | …ٍ عَاشٍ رَکّابُ عَشَوَاتٍ لَم یَعَضّ عَلَی العِلمِ | بِضِرسٍ قَاطِعٍ یَذرُو الرّوَایَاتِ ذَروَ الرّیحِ …
-  suspect ch32: join 1526 > 1200 | …َی المُعَاهِدَةِ فَیَنتَزِعُ حِجلَهَا وَ قُلُبَهَا | وَ قَلَائِدَهَا وَ رُعُثَهَا مَا تَمتَنِعُ مِنهُ إ…
-  suspect ch41: join 1267 > 1200 | …ذَلِکَ ضَربٌ بِالمَشرَفِیّةِ تَطِیرُ مِنهُ فَرَاشُ | الهَامِ وَ تَطِیحُ السّوَاعِدُ وَ الأَقدَامُوَ یَف…
-  suspect ch45: B opens a variant narration | …‌ّ حَتّی یَستَرِیحَ بَرّ وَ یُستَرَاحَ مِن فَاجِرٍ | وَ فِی رِوَایَةٍ أُخرَی أَنّهُ ع لَمّا سَمِعَ تَحک…
-  suspect ch69: B opens a new unit | …َ بِهَا بَصّرَتهُ وَ مَن أَبصَرَ إِلَیهَا أَعمَتهُ | قال الشریف أقول و إذاتأمل المتأمل قوله ع و من أبصر…
-  suspect ch73: join 1805 > 1200 | … وَ أَلَمِ المَضَضِ وَ غُصَصِ الجَرَضِ وَ تَلَفّتِ | الِاستِغَاثَةِ بِنُصرَةِ الحَفَدَةِ وَ الأَقرِبَاء…
-  suspect ch77: join 1756 > 1200 | …لکَاذِبُ عَلَی شَرَفِ مَهوَاةٍ وَ مَهَانَةٍ وَ لَا | تَحَاسَدُوا فَإِنّ الحَسَدَ یَأکُلُ الإِیمَانَ کَم…
-  suspect ch78: join 1480 > 1200 | …ُلّ فَرعٍ إِلَی أَصلِهِ مِصبَاحُ ظُلُمَاتٍ کَشّافُ | عَشَوَاتٍ مِفتَاحُ مُبهَمَاتٍ دَفّاعُ مُعضِلَاتٍ د…
-  suspect ch81: join 1349 > 1200 | …ترَةٍ مِنَ الرّسُلِ وَ طُولِ هَجعَةٍ مِنَ الأُمَمِ | وَ اعتِزَامٍ مِنَ الفِتَنِ وَ انتِشَارٍ مِنَ الأُم…
-  suspect ch84: join 1710 > 1200 | …َنَزّلَت بِهِ مُحکَمَاتُ آیَاتِکَ وَ نَطَقَت عَنهُ | شَوَاهِدُ حُجَجِ بَیّنَاتِکَ وَ إِنّکَ أَنتَ اللّه…
-  suspect ch87: join 2371 > 1200 | …یرُ بِذُیُولِهَا وَ تَعفُو الأَمطَارُ بِسُیُولِهَا | وَ عَومِ بَنَاتِ الأَرضِ فِی کُثبَانِ الرّمَالِ وَ…
-  suspect ch90: join 2219 > 1200 | …اءُ مُظلِمَةٌ عَمّت خُطّتُهَا وَ خَصّت بَلِیّتُهَا | وَ أَصَابَ البَلَاءُ مَن أَبصَرَ فِیهَا وَ أَخطَأَ…
-  suspect ch96: join 1627 > 1200 | …َهَا إِلَی زَوَالٍ وَ ضَرّاءَهَا وَ بُؤسَهَا إِلَی | نَفَادٍ وَ کُلّ مُدّةٍ فِیهَا إِلَی انتِهَاءٍ وَ ک…
-  suspect ch102: B opens a new unit | …َنّ البَاطِلَ حَتّی أُخرِجَ الحَقّ مِن خَاصِرَتِهِ | قال السید الشریف الرضی و قدتقدم مختار هذه الخطبة إ…
-  suspect ch108: join 1423 > 1200 | …َ الفُسُوقُ نَسَباً وَ العَفَافُ عَجَباً وَ لُبِسَ | الإِسلَامُ لُبسَ الفَروِ مَقلُوباً…
-  suspect ch111: join 1292 > 1200 | …یثُ لَا یَظعَنُ النّزّالُ وَ لَا تَتَغَیّرُ بِهِمُ | الحَالُ وَ لَا تَنُوبُهُمُ الأَفزَاعُ وَ لَا تَنَا…
-  suspect ch114: join 1626 > 1200 | …مَةً فَجَاءُوهَا کَمَا فَارَقُوهَا حُفَاةً عُرَاةً | قَد ظَعَنُوا عَنهَا بِأَعمَالِهِم إِلَی الحَیَاةِ …
-  suspect ch116: join 2281 > 1200 | …ِ أَوسَعُ مِنَ ألّذِی نُهِیتُم عَنهُ وَ مَا أُحِلّ | لَکُم أَکثَرُ مِمّا حُرّمَ عَلَیکُم فَذَرُوا مَا ق…
-  suspect ch122: join 1378 > 1200 | …لَا یُبَشّرُونَ بِالأَحیَاءِ وَ لَا یُعَزّونَ عَنِ | المَوتَی مُرهُ العُیُونِ مِنَ البُکَاءِ خُمصُ البُ…
-  suspect ch123: join 1779 > 1200 | …َصَاحِفَ حِیلَةً وَ غِیلَةً وَ مَکراً وَ خَدِیعَةً | إِخوَانُنَا وَ أَهلُ دَعوَتِنَا استَقَالُونَا وَ ا…
-  suspect ch126: join 1572 > 1200 | …لحَقّ لَا یُبصِرُونَهُ وَ مُوزَعِینَ بِالجَورِ لَا | یَعدِلُونَ بِهِ جُفَاةٍ عَنِ الکِتَابِ نُکُبٍ عَنِ…
-  suspect ch128: join 1932 > 1200 | …شّیطَانِ کَمَا أَنّ الشّاذّ مِنَ الغَنَمِ لِلذّئبِ | أَلَا مَن دَعَا إِلَی هَذَا الشّعَارِ فَاقتُلُوهُ …
-  suspect ch131: join 1434 > 1200 | …ولِیَائِهِ عِندَهُ هَیهَاتَ لَا یُخدَعُ اللّهُ عَن | جَنّتِهِ وَ لَا تُنَالُ مَرضَاتُهُ إِلّا بِطَاعَتِ…
-  suspect ch143: join 1985 > 1200 | …َ أللّهُمّ فَاسقِنَا غَیثَکَ وَ لَا تَجعَلنَا مِنَ | القَانِطِینَ وَ لَا تُهلِکنَا بِالسّنِینَ وَ لَا ت…
-  suspect ch147: join 1305 > 1200 | …م مِنکَ وَ هُوَ أَقدَرُ عَلَی تَغیِیرِ مَا یَکرَهُ | وَ أَمّا مَا ذَکَرتَ مِن عَدَدِهِم فَإِنّا لَم نَک…
-  suspect ch148: join 1301 > 1200 | …رِ فَقَد نَبَذَ الکِتَابَ حَمَلَتُهُ وَ تَنَاسَاهُ | حَفَظَتُهُ فَالکِتَابُ یَومَئِذٍ وَ أَهلُهُ طَرِید…
-  suspect ch151: join 1319 > 1200 | …یِ فَإِنّهُ أَوعَظُ لِلمُعتَبِرِینَ مِنَ المَنطِقِ | البَلِیغِ وَ القَولِ المَسمُوعِ ودَاَعیِ لَکُم وَد…
-  suspect ch154: join 1603 > 1200 | …دُمَ الحُمُرِ فِی العَانَةِ قَدِ اضطَرَبَ مَعقُودُ | الحَبلِ وَ عمَیِ‌َ وَجهُ الأَمرِ تَغِیضُ فِیهَا ال…
-  suspect ch158: join 1425 > 1200 | …دِینِهِ أَو یَلقَی النّاسَ بِوَجهَینِ أَو یمَشیِ‌َ | فِیهِم بِلِسَانَینِ اعقِل ذَلِکَ فَإِنّ المِثلَ دَ…
-  suspect ch159: join 1557 > 1200 | …ِرَةِ فَإِنّهُ مِنهَا قَدِمَ وَ إِلَیهَا یَنقَلِبُ | فَالنّاظِرُ بِالقَلبِ العَامِلُ بِالبَصَرِ یَکُونُ…
-  suspect ch164: join 1210 > 1200 | …َاطِیلُ وَ اضمَحَلّت عَنکُمُ العِلَلُ وَ استَحَقّت | بِکُمُ الحَقَائِقُ وَ صَدَرَت بِکُمُ الأُمُورُ مَص…
-  suspect ch169: join 2311 > 1200 | …ِیمِ زُلفَتِهِ فَلیَنظُر نَاظِرٌ بِعَقلِهِ أَکرَمَ | اللّهُ مُحَمّداً بِذَلِکَ أَم أَهَانَهُ فَإِن قَال…
-  suspect ch173: join 1241 > 1200 | …َا انبِسَاطُ خُطوَةٍ فِی لَیلٍ دَاجٍ وَ لَا غَسَقٍ | سَاجٍ یَتَفَیّأُ عَلَیهِ القَمَرُ المُنِیرُ وَ تَع…
-  suspect ch192: join 1461 > 1200 | …یَستَقِیمَ قَلبُهُ وَ لَا یَستَقِیمُ قَلبُهُ حَتّی | یَستَقِیمَ لِسَانُهُ فَمَنِ استَطَاعَ مِنکُم أَن ی…
-  suspect ch196: join 1269 > 1200 | … قَالٍ وَ بِکُم غَیرُ کَثِیرٍ لِلّهِ أَنتُم أَ مَا | دِینٌ یَجمَعُکُم وَ لَا حَمِیّةٌ تَشحَذُکُم أَ وَ …
-  suspect ch201: join 1981 > 1200 | …ِفَهُ لَهُ وَ لَهُ أَجرٌ کَرِیمٌفَلَم یَستَنصِرکُم | مِن ذُلّ وَ لَم یَستَقرِضکُم مِن قُلّ استَنصَرَکُم…
-  suspect ch204: join 1455 > 1200 | …ی دَعَائِمِهَا لَم یَشرَکهُ فِی فِطرَتِهَا فَاطِرٌ | وَ لَم یُعِنهُ عَلَی خَلقِهَا قَادِرٌ وَ لَو ضَرَب…
-  suspect ch206: join 1377 > 1200 | …ئنَاسٍ وَ لَا مِن حَالِ جَهلٍ وَ عَمًی إِلَی حَالِ | عِلمٍ وَ التِمَاسٍ وَ لَا مِن فَقرٍ وَ حَاجَةٍ إِل…
-  suspect ch211: join 1703 > 1200 | … لَا تَستَعجِلُوا بِمَا لَم یُعَجّلهُ اللّهُ لَکُم | فَإِنّهُ مَن مَاتَ مِنکُم عَلَی فِرَاشِهِ وَ هُوَ …
-  suspect ch213: join 2399 > 1200 | … بِأَعلَاقِهَا فَإِنّ بَرقَهَا خَالِبٌ وَ نُطقَهَا | کَاذِبٌ وَ أَموَالَهَا مَحرُوبَةٌ وَ أَعلَاقَهَا م…
-  suspect ch216: join 1865 > 1200 | …ُعَ مَسلَحَةً بَینَکُم وَ بَینَ عَدُوّکُم إِبلِیسَ | وَ جُنُودِهِ فَإِنّ لَهُ مِن کُلّ أُمّةٍ جُنُوداً …
-  suspect ch219: join 1821 > 1200 | … لَو فَعَلَ لَسَقَطَ البَلَاءُ وَ بَطَلَ الجَزَاءُ | وَ اضمَحَلّتِ الأَنبَاءُ وَ لَمَا وَجَبَ لِلقَابِل…
-  suspect ch220: join 1841 > 1200 | …َضرَاءَ وَ یَاقُوتَةٍ حَمرَاءَ وَ نُورٍ وَ ضِیَاءٍ | لَخَفّفَ ذَلِکَ مُصَارَعَةَ الشّکّ فِی الصّدُورِ و…
-  suspect ch222: join 2174 > 1200 | …اماً وَ قَد بَلَغَتِ الکَرَامَةُ مِنَ اللّهِ لَهُم | مَا لَم تَذهَبِ الآمَالُ إِلَیهِ بِهِم فَانظُرُوا …
-  suspect ch224: join 1815 > 1200 | …أَهلِ البغَی‌ِ وَ النّکثِ وَ الفَسَادِ فِی الأَرضِ | فَأَمّا النّاکِثُونَ فَقَد قَاتَلتُ وَ أَمّا القَا…
-  suspect ch227: join 1605 > 1200 | …ءَ إِن سَأَلُوا أَلحَفُوا وَ إِن عَذَلُوا کَشَفُوا | وَ إِن حَکَمُوا أَسرَفُوا قَد أَعَدّوا لِکُلّ حَقّ…
-  suspect ch229: join 1461 > 1200 | …ّعَةِ وَ مَعَاقِلِ الحِرزِ وَ مَنَازِلِ العِزّ فِی | یَومٍ تَشخَصُ فِیهِ الأَبصَارُ وَ تُظلِمُ لَهُ الأ…
-  suspect ch232: join 1483 > 1200 | …ورُ دَنَسِ أَنفُسِکُم وَ جِلَاءُ عَشَا أَبصَارِکُم | وَ أَمنُ فَزَعِ جَأشِکُم وَ ضِیَاءُ سَوَادِ ظُلمَت…
-  suspect ch235: join 1399 > 1200 | …َ عُیُونٌ لَا یُنضِبُهَا المَاتِحُونَ وَ مَنَاهِلُ | لَا یَغِیضُهَا الوَارِدُونَ وَ مَنَازِلُ لَا یَضِل…
-  suspect ch247: join 1249 > 1200 | …اضِعِهَا فَسُبحَانَ مَن أَمسَکَهَا بَعدَ مَوَجَانِ | مِیَاهِهَا وَ أَجمَدَهَا بَعدَ رُطُوبَةِ أَکنَافِه…
-  suspect ch257: join 1630 > 1200 | …ومَ ذَاکَ دَاحِضَةٌ وَ عَلَائِقِ عُذرٍ مُنقَطِعَةٌ | فَتَحَرّ مِن أَمرِکَ مَا یَقُومُ بِهِ عُذرُکَ وَ ت…
-  suspect ch258: join 1784 > 1200 | …َتّبِعُ قِیَادَهُ مُفَارِقاً طرَیِقتَیِ فَأَحمَیتُ | لَهُ حَدِیدَةً ثُمّ أَدنَیتُهَا مِن جِسمِهِ لِیَعت…
-  suspect ch260: join 1476 > 1200 | …َ اللّاطِئَةَ المُلحَدَةَ التّیِ قَد بنُیِ‌َ عَلَی | الخَرَابِ فِنَاؤُهَا وَ شُیّدَ بِالتّرَابِ بِنَاؤُ…
-  suspect ch276: join 1556 > 1200 | …َمنٍ وَ کَانَ رَسُولُ اللّهِص إِذَا احمَرّ البَأسُ | وَ أَحجَمَ النّاسُ قَدّمَ أَهلَ بَیتِهِ فَوَقَی بِ…
-  suspect ch277: join 1561 > 1200 | …تَ ثَائِراً بِدَمِ عُثمَانَ وَ لَقَد عَلِمتَ حَیثُ | وَقَعَ دَمُ عُثمَانَ فَاطلُبهُ مِن هُنَاکَ إِن کُن…
-  suspect ch281: join 1239 > 1200 | …وَ مَن أَکَلَهُ البَاطِلُ فَإِلَی النّارِ وَ أَمّا | استِوَاؤُنَا فِی الحَربِ وَ الرّجَالِ فَلَستَ بِأَ…
-  suspect ch287: join 1626 > 1200 | … الأَرضِ إِلَی جَوَادّ الطّرُقِ وَ لیُرَوّحهَا فِی | السّاعَاتِ وَ لیُمهِلهَا…
-  suspect ch289: join 1516 > 1200 | …ّتِ لَهَا وَ لَا تُعَجّل وَقتَهَا لِفَرَاغٍ وَ لَا | تُؤَخّرهَا عَن وَقتِهَا لِاشتِغَالٍ وَ اعلَم أَنّ …
-  suspect ch293: join 2043 > 1200 | … لَو أُوتِیتَهُ فَلتَکُن مَسأَلَتُکَ فِیمَا یَبقَی | لَکَ جَمَالُهُ وَ یُنفَی عَنکَ وَبَالُهُ فَالمَالُ…
-  suspect ch296: join 1433 > 1200 | … تَعَجّلتَهُ وَ قَطِیعَةُ الجَاهِلِ تَعدِلُ صِلَةَ | العَاقِلِ مَن أَمِنَ الزّمَانَ خَانَهُ وَ مَن أَعظ…
-  suspect ch304: join 2109 > 1200 | …یَفیِ ألّذِی مَا ضَرَبتُ بِهِ أَحَداً إِلّا دَخَلَ | النّارَ وَ وَ اللّهِ لَو أَنّ الحَسَنَ وَ الحُسَین…
-  suspect ch307: join 1880 > 1200 | …لحِ مَأدُوماً وَ لَأَدَعَنّ مقُلتَیِ کَعَینِ مَاءٍ | نَضَبَ مَعِینُهَا مُستَفرِغَةً دُمُوعَهَا أَ تَمتَ…
-  suspect ch312: join 1364 > 1200 | …ُم فَإِنّ اللّهَ سُبحَانَهُ قَدِ اصطَنَعَ عِندَنَا | وَ عِندَکُم أَن نَشکُرَهُ بِجُهدِنَا وَ أَن نَنصُر…
-  suspect ch322: join 1791 > 1200 | …ّذِی أَعضَضتُهُ بِجَدّکَ وَ خَالِکَ وَ أَخِیکَ فِی | مَقَامٍ وَاحِدٍ وَ إِنّکَ وَ اللّهِ مَا عَلِمتُ ال…
-  suspect ch338: join 2087 > 1200 | …َ الکُفرُ عَلَی أَربَعِ دَعَائِمَ عَلَی التّعَمّقِ | وَ التّنَازُعِ وَ الزّیغِ وَ الشّقَاقِ فَمَن تَعَم…
-  suspect ch357: join 1432 > 1200 | …یکَ تبَتغَیِ لَهُمُ الشّفَاءَ وَ تَستَوصِفُ لَهُمُ | الأَطِبّاءَ غَدَاةَ لَا یغُنیِ عَنهُم دَوَاؤُکَ وَ…
-  suspect ch360: join 1633 > 1200 | …ِ لِلشّهوَةِ أَو مُغرَماً بِالجَمعِ وَ الِادّخَارِ | لَیسَا مِن رُعَاةِ الدّینِ فِی شَیءٍ أَقرَبُ شَیءٍ…
-  suspect ch361: join 1678 > 1200 | …ِ مَعَ الفُقَرَاءِ یَحکُمُ عَلَی غَیرِهِ لِنَفسِهِ | وَ لَا یَحکُمُ عَلَیهَا لِغَیرِهِ یُرشِدُ غَیرَهُ …
-  suspect ch365: B opens a new unit | …َ تَکُونُ الخِلَافَةُ بِالصّحَابَةِ وَ القَرَابَةِ | قال الرضی وروی له شعر فی هذاالمعنی…
-  suspect ch373: B opens a new unit | …َجَرُ الغَصِیبُ فِی الدّارِ رَهنٌ عَلَی خَرَابِهَا | قال الرضی ویروی هذاالکلام عن النبی ص و لاعجب أن یش…
-  suspect ch381: B opens a new unit | … هُمُ القَادَةُ أَوِ المَوزُوعُ وَ هُمُ الوَزَعَةُ | فلما قال ع هذاالقول فی کلام طویل قدذکرنا مختاره فی…
-  suspect ch391: B opens a new unit | …َعسُوبُ المُؤمِنِینَ وَ المَالُ یَعسُوبُ الفُجّارِ | قال الرضی ومعنی ذلک أن المؤمنین یتبعوننی والفجار ی…
+merged: 455
+left alone: 30
+  suspect ch16: B opens a new unit | … أَمِیرُ المُؤمِنِینَ ع بَلَغَ مِنهُ حَیثُ أَرَادَ | قال الشریف رضی اللّه عنه قوله علیه السلام کراکب ال…
+  suspect ch31: B opens a new unit | …مَا وَ لَعَلّ وَ لَقَلّمَا أَدبَرَ شَیءٌ فَأَقبَلَ | قال السید الشریف وأقول إن فی هذاالکلام الأدنی من م…
+  suspect ch39: B opens a new unit | …أَن یَمقُتَهُ الأَقرَبُ وَ لَا یَأمَنَهُ الأَبعَدُ | قال السید الشریف یرید ع أنه أسر فی الکفر مرة و فی …
+  suspect ch41: B opens a new unit | …تَلحَقُوا فَإِنّمَا یُنتَظَرُ بِأَوّلِکُم آخِرُکُم | قال السید الشریف أقول إن هذاالکلام لووزن بعدکلام ا…
+  suspect ch50: B opens a new unit | …ثُمّ نَزَلَ ع مِنَ المِنبَرِ | قال السید الشریف أقول الأرمیة جمع رمی‌ّ و هوالسحاب…
+  suspect ch58: B opens a new unit | …مِنَ الدّنیَا مَا تَحرُزُونَ بِهِ أَنفُسَکُم غَداً | قال السید الشریف رضی الله عنه وأقول إنه لو کان کلا…
+  suspect ch80: B opens a new unit | …کَأَنّما یُساقُونَ إِلَی المَوتِ وَ هُم یَنظُرُونَ | قال السید الشریف أقول قوله ع متذائب أی مضطرب من قو…
+  suspect ch81: B opens a variant narration | …‌ّ حَتّی یَستَرِیحَ بَرّ وَ یُستَرَاحَ مِن فَاجِرٍ | وَ فِی رِوَایَةٍ أُخرَی أَنّهُ ع لَمّا سَمِعَ تَحک…
+  suspect ch83: B opens a new unit | …مَلٌ وَ لَا حِسَابَ وَ غَداً حِسَابٌ وَ لَا عَمَلَ | قال الشریف أقول الحذاء السریعة و من الناس من یرویه…
+  suspect ch104: B opens a new unit | …وَ أَثَرَةً یَتّخِذُهَا الظّالِمُونَ فِیکُم سُنّةً | قال الشریف قوله ع و لابقی منکم آبر یروی علی ثلاثة …
+  suspect ch131: B opens a new unit | …َ بِهَا بَصّرَتهُ وَ مَن أَبصَرَ إِلَیهَا أَعمَتهُ | قال الشریف أقول و إذاتأمل المتأمل قوله ع و من أبصر…
+  suspect ch142: B opens a new unit | …ائِبِ المُنتَظَرِ وَ إِخذَةِ العَزِیزِ المُقتَدِرِ | قال الشریف و فی الخبر أنه ع لماخطب بهذه الخطبة اقش…
+  suspect ch186: B opens a new unit | …لٍإِنّ فِی ذلِکَ لَآیاتٍ وَ إِن کُنّا لَمُبتَلِینَ | قال السید الشریف الرضی أما قوله ع کل مؤمن نومة فإن…
+  suspect ch187: B opens a new unit | …َنّ البَاطِلَ حَتّی أُخرِجَ الحَقّ مِن خَاصِرَتِهِ | قال السید الشریف الرضی و قدتقدم مختار هذه الخطبة إ…
+  suspect ch194: B opens a new unit | …َ لَا ضَالّینَ وَ لَا مُضِلّینَ وَ لَا مَفتُونِینَ | قال الشریف و قدمضی هذاالکلام فیما تقدم إلاأننا کرر…
+  suspect ch217: B opens a new unit | …رَتَکُم وَ یُذِیبُ شَحمَتَکُم إِیهٍ أَبَا وَذَحَةَ | قال الشریف الوذحة الخنفساء و هذاالقول یومئ به إلی …
+  suspect ch225: B opens a new unit | …َرضِهِم وَ بِأَعنَانِ مَسَارِبِهِم وَ مَسَارِحِهِم | قال السید الشریف أقول الدعق الدق أی تدق الخیول بحو…
+  suspect ch433: A ends a sentence | …م إِلَی الحَقّ وَ أَلهَمَنَا وَ إِیّاکُمُ الصّبرَ. | ثم قال ع رَحِمَ اللّهُ رَجُلًا رَأَی حَقّاً فَأَعَ…
+  suspect ch504: B opens a new unit | …عِندَ اللّهِ خَیرٌ لِلأَبرارِ | قال السید الشریف رضی الله عنه أقول و قدمضی بعض هذا…
+  suspect ch505: B opens a new unit | …َةٌ قَد أَفرَجَ عَنهَا الرّقّ وَ حَرّرَهَا العِتقُ | قال الشریف قوله ع فی هذه الوصیة وألا یبیع من نخلها…
+  suspect ch530: B opens a new unit | …ِهَا کَالوَاغِلِ المُدَفّعِ وَ النّوطِ المُذَبذَبِ | فَلَمّا قَرَأَ زِیَادٌ الکِتَابَ قَالَ شَهِدَ بِهَ…
+  suspect ch530: B opens a new unit | …َ لَم تَزَل فِی نَفسِهِ حَتّی ادّعَاهُ مُعَاوِیَةُ | قال الرضی قوله ع الواغل هو ألذی یهجم علی الشرب لیش…
+  suspect ch557: B opens a new unit | …ینَ یَصِلُ إِلَیکَ کتِاَبیِ هَذَا إِن شَاءَ اللّهُ | قال الرضی والمنذر بن الجارود هذا هو ألذی قال فیه أ…
+  suspect ch597: B opens a new unit | …َ لِهَلَکَةِ الدّنیَا وَ الآخِرَةِ هَلَکَ فِیهِمَا | قال الرضی و بعد هذاکلام ترکنا ذکره خوف الإطالة وال…
+  suspect ch659: B opens a new unit | …حِبّ تَثمِیرَ المَالِ وَ یَکرَهُ انثِلَامَ الحَالِ | قال الرضی و هذا من غریب ماسمع منه فی التفسیر…
+  suspect ch716: B opens a new unit | … فِی غَیرِ رَبّهِ وَ لَا یَخشَی رَبّهُ فِی خَلقِهِ | قال الرضی و لو لم یکن فی هذاالکتاب إلا هذاالکلام ل…
+  suspect ch756: B opens a new unit | …َ تَکُونُ الخِلَافَةُ بِالصّحَابَةِ وَ القَرَابَةِ | قال الرضی وروی له شعر فی هذاالمعنی…
+  suspect ch806: B opens a new unit | …َجَرُ الغَصِیبُ فِی الدّارِ رَهنٌ عَلَی خَرَابِهَا | قال الرضی ویروی هذاالکلام عن النبی ص و لاعجب أن یش…
+  suspect ch837: B opens a new unit | … هُمُ القَادَةُ أَوِ المَوزُوعُ وَ هُمُ الوَزَعَةُ | فلما قال ع هذاالقول فی کلام طویل قدذکرنا مختاره فی…
+  suspect ch892: B opens a new unit | …َعسُوبُ المُؤمِنِینَ وَ المَالُ یَعسُوبُ الفُجّارِ | قال الرضی ومعنی ذلک أن المؤمنین یتبعوننی والفجار ی…
 
