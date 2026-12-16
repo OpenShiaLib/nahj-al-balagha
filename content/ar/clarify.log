@@ -1482,3 +1482,44 @@ left alone: 5
   suspect ch806: B opens a new unit | …َجَرُ الغَصِیبُ فِی الدّارِ رَهنٌ عَلَی خَرَابِهَا | قال الرضی ویروی هذاالکلام عن النبی ص و لاعجب أن یش…
   suspect ch892: B opens a new unit | …َعسُوبُ المُؤمِنِینَ وَ المَالُ یَعسُوبُ الفُجّارِ | قال الرضی ومعنی ذلک أن المؤمنین یتبعوننی والفجار ی…
 
+# reflow nahj-al-balagha/ar
+
+ch1: 945 + 52 chars -> one paragraph, pages [35]
+ch157: 2945 + 963 chars -> one paragraph, pages [126, 127]
+ch159: 2194 + 1014 chars -> one paragraph, pages [129, 130]
+ch174: 1528 + 38 chars -> one paragraph, pages [142]
+ch177: 1628 + 148 chars -> one paragraph, pages [145]
+ch204: 1845 + 762 chars -> one paragraph, pages [160]
+ch226: 1573 + 38 chars -> one paragraph, pages [183]
+ch275: 1604 + 503 chars -> one paragraph, pages [211]
+ch362: 1381 + 151 chars -> one paragraph, pages [264]
+ch373: 5120 + 1378 chars -> one paragraph, pages [273, 274, 275, 276]
+ch408: 4914 + 83 chars -> one paragraph, pages [304, 305, 306]
+ch452: 1251 + 638 chars -> one paragraph, pages [334]
+ch506: 2461 + 240 chars -> one paragraph, pages [381, 382]
+ch508: 2429 + 410 chars -> one paragraph, pages [384, 385]
+ch509: 1337 + 1679 chars -> one paragraph, pages [386]
+ch509: 1679 + 39 chars -> one paragraph, pages [387]
+ch512: 2088 + 10334 chars -> one paragraph, pages [392]
+ch515: 1319 + 31 chars -> one paragraph, pages [403]
+ch515: 1247 + 28 chars -> one paragraph, pages [404]
+ch531: 1928 + 81 chars -> one paragraph, pages [417, 418]
+ch539: 2855 + 34 chars -> one paragraph, pages [428, 429]
+ch539: 7684 + 11954 chars -> one paragraph, pages [430, 431, 432, 433, 434, 435]
+ch539: 11954 + 734 chars -> one paragraph, pages [436, 437, 438, 439, 440, 441, 442, 443]
+ch555: 2166 + 279 chars -> one paragraph, pages [460]
+ch713: 1964 + 509 chars -> one paragraph, pages [496, 497]
+
+merged: 25
+left alone: 10
+  suspect ch131: B opens a new unit | …َ بِهَا بَصّرَتهُ وَ مَن أَبصَرَ إِلَیهَا أَعمَتهُ | قال الشریف أقول و إذاتأمل المتأمل قوله ع و من أبصر…
+  suspect ch142: B opens a new unit | …ائِبِ المُنتَظَرِ وَ إِخذَةِ العَزِیزِ المُقتَدِرِ | قال الشریف و فی الخبر أنه ع لماخطب بهذه الخطبة اقش…
+  suspect ch187: B opens a new unit | …َنّ البَاطِلَ حَتّی أُخرِجَ الحَقّ مِن خَاصِرَتِهِ | قال السید الشریف الرضی و قدتقدم مختار هذه الخطبة إ…
+  suspect ch225: B opens a new unit | …َرضِهِم وَ بِأَعنَانِ مَسَارِبِهِم وَ مَسَارِحِهِم | قال السید الشریف أقول الدعق الدق أی تدق الخیول بحو…
+  suspect ch433: A ends a sentence | …م إِلَی الحَقّ وَ أَلهَمَنَا وَ إِیّاکُمُ الصّبرَ. | ثم قال ع رَحِمَ اللّهُ رَجُلًا رَأَی حَقّاً فَأَعَ…
+  suspect ch597: B opens a new unit | …َ لِهَلَکَةِ الدّنیَا وَ الآخِرَةِ هَلَکَ فِیهِمَا | قال الرضی و بعد هذاکلام ترکنا ذکره خوف الإطالة وال…
+  suspect ch716: B opens a new unit | … فِی غَیرِ رَبّهِ وَ لَا یَخشَی رَبّهُ فِی خَلقِهِ | قال الرضی و لو لم یکن فی هذاالکتاب إلا هذاالکلام ل…
+  suspect ch756: B opens a new unit | …َ تَکُونُ الخِلَافَةُ بِالصّحَابَةِ وَ القَرَابَةِ | قال الرضی وروی له شعر فی هذاالمعنی…
+  suspect ch806: B opens a new unit | …َجَرُ الغَصِیبُ فِی الدّارِ رَهنٌ عَلَی خَرَابِهَا | قال الرضی ویروی هذاالکلام عن النبی ص و لاعجب أن یش…
+  suspect ch892: B opens a new unit | …َعسُوبُ المُؤمِنِینَ وَ المَالُ یَعسُوبُ الفُجّارِ | قال الرضی ومعنی ذلک أن المؤمنین یتبعوننی والفجار ی…
+
