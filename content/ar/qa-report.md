@@ -5,7 +5,7 @@
 | metric | value |
 |---|---|
 | chapters | 1058 |
-| blocks | 2645 |
+| blocks | 2564 |
 | source → extracted chars | 605,902 → 606,273 (0.0% lost) |
 | print page markers | 559 |
 | footnote refs / bodies | 0 / 202 |
@@ -31,9 +31,9 @@
 - duplicate chapter title x2: اللّه ورسوله
 - duplicate chapter title x4: الرسول الأعظم
 - duplicate chapter title x2: العظة بالتقوی
-- 640 chapter(s) with <=2 blocks
+- 772 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
-- 176 orphan footnote body(ies) (first: ch-002: ['1', '2', '3', '4', '5'])
+- 185 orphan footnote body(ies) (first: ch-002: ['1'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
