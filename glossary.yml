@@ -1,0 +1,412 @@
+version: 1
+scope: book:nahj-al-balagha
+languages: [en, fa, ar, fr, es, pt, ru, zh, hi, ur, ja, id]
+status: active
+note: >-
+  Book-specific terms of Nahj al-Balagha. Entries here only ADD terms the
+  collection-wide glossary (glossary/global.yml) does not already fix; a
+  source term repeated there is dropped at load time so the global
+  rendering always wins.
+
+terms:
+  # ---------------------------------------------------------------- author
+  - source: "الشریف الرضی"
+    kind: name
+    note: "the compiler of the collection; al-Sharif al-Radi"
+    render:
+      en: "al-Sharif al-Radi"
+      fa: "شریف رضی"
+      ar: "الشریف الرضی"
+      fr: "ach-Chérif ar-Radī"
+      es: "al-Sharif al-Radí"
+      pt: "ash-Sharif ar-Radí"
+      ru: "аш-Шариф ар-Ради"
+      zh: "沙里夫·拉迪"
+      hi: "शरीफ़ रज़ी"
+      ur: "شریف رضی"
+      ja: "シャリーフ・ラディー"
+      id: "asy-Syarif ar-Radhi"
+
+  - source: "قال الرضی"
+    kind: name
+    note: >-
+      the compiler's gloss — "al-Radi said". Scoped to قال الرضی because the
+      bare word الرضی is also the ADJECTIVE "content/pleased" (فَلا تَعتَبِرُوا
+      الرّضَی وَ السّخط = "contentment and displeasure"), where forcing the
+      personal name would be wrong. The full name is الشریف الرضی below.
+    render:
+      en: "al-Radi"
+      fa: "رضی"
+      ar: "الرضی"
+      fr: "ar-Radī"
+      es: "al-Radí"
+      pt: "ar-Radí"
+      ru: "ар-Ради"
+      zh: "拉迪"
+      hi: "रज़ी"
+      ur: "رضی"
+      ja: "ラディー"
+      id: "ar-Radhi"
+
+  # ----------------------------------------------------------------- book
+  - source: "نهج البلاغة"
+    kind: title
+    note: "the title of the book itself"
+    render:
+      en: "Nahj al-Balagha"
+      fa: "نهج البلاغه"
+      ar: "نهج البلاغة"
+      fr: "Nahj al-Balagha"
+      es: "Nahj al-Balagha"
+      pt: "Nahj al-Balagha"
+      ru: "Нахдж аль-Балага"
+      zh: "纳赫吉·巴拉加"
+      hi: "नहज अल-बलाग़ा"
+      ur: "نہج البلاغہ"
+      ja: "ナフジュ・アル＝バラーガ"
+      id: "Nahj al-Balagha"
+
+  - source: "الشقشقیة"
+    kind: title
+    note: "Sermon 3, the complaint about the caliphate"
+    render:
+      en: "al-Shiqshiqiyyah"
+      fa: "شقشقیه"
+      ar: "الشقشقیة"
+      fr: "ach-Chiqchiqiyya"
+      es: "al-Shiqshiqiyya"
+      pt: "ash-Shiqshiqiyya"
+      ru: "аш-Шикшикийя"
+      zh: "什格希格叶"
+      hi: "शिक़शिक़िय्या"
+      ur: "شقشقیہ"
+      ja: "シクシュキーヤ"
+      id: "asy-Syiqsyiqiyyah"
+
+  # ------------------------------------------------------------- battles
+  - source: "صفین"
+    kind: name
+    note: "the battle against Mu'awiyah, 657 CE"
+    render:
+      en: "Siffin"
+      fa: "صفین"
+      ar: "صفین"
+      fr: "Siffin"
+      es: "Siffin"
+      pt: "Siffin"
+      ru: "Сиффин"
+      zh: "锡芬"
+      hi: "सफ़्फ़ीन"
+      ur: "صفین"
+      ja: "シッフィーン"
+      id: "Siffin"
+
+  - source: "الجمل"
+    kind: name
+    note: "battle name, 'the Camel'; renders حرب/وقعة الجمل as 'Battle of the Camel'"
+    render:
+      en: "the Camel"
+      fa: "جمل"
+      ar: "الجمل"
+      fr: "le Chameau"
+      es: "el Camello"
+      pt: "o Camelo"
+      ru: "Джамал"
+      zh: "骆驼"
+      hi: "ऊँट"
+      ur: "جمل"
+      ja: "ラクダ"
+      id: "Unta"
+
+  - source: "أصحاب الجمل"
+    kind: name
+    note: "the partisans of Talhah and al-Zubayr at Basra"
+    render:
+      en: "partisans of the Camel"
+      fa: "اصحاب جمل"
+      ar: "أصحاب الجمل"
+      fr: "partisans du Chameau"
+      es: "partidarios del Camello"
+      pt: "partidários do Camelo"
+      ru: "сторонники Джамал"
+      zh: "骆驼派"
+      hi: "ऊँट-पक्ष"
+      ur: "اصحاب جمل"
+      ja: "ラクダ派"
+      id: "pengikut Unta"
+
+  - source: "النهروان"
+    kind: name
+    note: "the Kharijite stronghold on the Nahrawan canal"
+    render:
+      en: "Nahrawan"
+      fa: "نهروان"
+      ar: "النهروان"
+      fr: "Nahrawan"
+      es: "Nahrawan"
+      pt: "Nahrawan"
+      ru: "Нахраван"
+      zh: "纳赫拉万"
+      hi: "नहरवान"
+      ur: "نہروان"
+      ja: "ナフラワーン"
+      id: "Nahrawan"
+
+  # -------------------------------------------------------------- groups
+  - source: "الخوارج"
+    kind: name
+    note: "the Kharijites"
+    render:
+      en: "the Kharijites"
+      fa: "خوارج"
+      ar: "الخوارج"
+      fr: "les Kharidjites"
+      es: "los jariyíes"
+      pt: "os carijas"
+      ru: "хариджиты"
+      zh: "哈瓦利吉派"
+      hi: "ख़ारिजी"
+      ur: "خوارج"
+      ja: "ハワーリジ"
+      id: "kaum Khawarij"
+
+  - source: "الحروریة"
+    kind: name
+    note: "the Haruriyyah, a Kharijite faction"
+    render:
+      en: "the Haruriyyah"
+      fa: "حروریه"
+      ar: "الحروریة"
+      fr: "les Harourites"
+      es: "los haruríes"
+      pt: "os haruritas"
+      ru: "харуриты"
+      zh: "哈鲁拉派"
+      hi: "हरूरिय्या"
+      ur: "حروریہ"
+      ja: "ハルーラ派"
+      id: "kaum Haruriyyah"
+
+  - source: "الناکثین"
+    kind: name
+    note: "the Oath-Breakers: those who broke their pledge to 'Ali"
+    render:
+      en: "the Oath-Breakers"
+      fa: "ناکثین"
+      ar: "الناکثین"
+      fr: "les Parjures"
+      es: "los Perjuradores"
+      pt: "os Perjuros"
+      ru: "клятвопреступники"
+      zh: "背约者"
+      hi: "शपथभंग करने वाले"
+      ur: "ناکثین"
+      ja: "偽誓者"
+      id: "Para Pembangkang Sumpah"
+
+  - source: "القاسطین"
+    kind: name
+    note: "the Iniquitous: those who overstepped in judgement"
+    render:
+      en: "the Iniquitous"
+      fa: "قاسطین"
+      ar: "القاسطین"
+      fr: "les Iniques"
+      es: "los Inicuos"
+      pt: "os Iníquos"
+      ru: "несправедливые"
+      zh: "不义者"
+      hi: "अन्यायी"
+      ur: "قاسطین"
+      ja: "不義者"
+      id: "Para Pelaku Kezaliman"
+
+  - source: "المارقین"
+    kind: name
+    note: "the Renegades: those who left the religion"
+    render:
+      en: "the Renegades"
+      fa: "مارقین"
+      ar: "المارقین"
+      fr: "les Renégats"
+      es: "los Renegados"
+      pt: "os Renegados"
+      ru: "отступники"
+      zh: "背教者"
+      hi: "विद्रोही"
+      ur: "مارقین"
+      ja: "脱教者"
+      id: "Para Murtadin"
+
+  # -------------------------------------------------------------- people
+  - source: "مالک الأشتر"
+    kind: name
+    note: "the governor of Egypt — full form (مع مالک الأشتر)"
+    render:
+      en: "Malik al-Ashtar"
+      fa: "مالک اشتر"
+      ar: "مالک الأشتر"
+      fr: "Malik al-Ashtar"
+      es: "Malik al-Ashtar"
+      pt: "Malik al-Ashtar"
+      ru: "Малик аль-Аштар"
+      zh: "马利克·阿什塔尔"
+      hi: "मालिक अश्तर"
+      ur: "مالک اشتر"
+      ja: "マーリク・アシュタール"
+      id: "Malik al-Ashtar"
+
+  - source: "الأشتر"
+    kind: name
+    note: "al-Ashtar alone (بالأشتر, نعی الأشتر) — do not expand to the full name"
+    render:
+      en: "al-Ashtar"
+      fa: "اشتر"
+      ar: "الأشتر"
+      fr: "al-Ashtar"
+      es: "al-Ashtar"
+      pt: "al-Ashtar"
+      ru: "аль-Аштар"
+      zh: "阿什塔尔"
+      hi: "अश्तर"
+      ur: "اشتر"
+      ja: "アシュタール"
+      id: "al-Ashtar"
+
+  - source: "طلحة"
+    kind: name
+    note: "Talhah ibn Ubaydallah, one of the three"
+    render:
+      en: "Talhah"
+      fa: "طلحه"
+      ar: "طلحة"
+      fr: "Talha"
+      es: "Talha"
+      pt: "Talha"
+      ru: "Тальха"
+      zh: "塔勒哈"
+      hi: "तल्हा"
+      ur: "طلحہ"
+      ja: "タルハ"
+      id: "Talhah"
+
+  - source: "الزبیر"
+    kind: name
+    note: "al-Zubayr ibn al-Awwam"
+    render:
+      en: "al-Zubayr"
+      fa: "زبیر"
+      ar: "الزبیر"
+      fr: "az-Zoubayr"
+      es: "az-Zubayr"
+      pt: "az-Zubayr"
+      ru: "аз-Зубайр"
+      zh: "祖拜尔"
+      hi: "ज़ुबैर"
+      ur: "زبیر"
+      ja: "ズバイル"
+      id: "az-Zubair"
+
+  - source: "معاویة"
+    kind: name
+    note: "Mu'awiyah ibn Abi Sufyan"
+    render:
+      en: "Mu'awiyah"
+      fa: "معاویه"
+      ar: "معاویة"
+      fr: "Mouawiya"
+      es: "Muawiya"
+      pt: "Muáuiya"
+      ru: "Муавия"
+      zh: "穆阿维叶"
+      hi: "मुआविया"
+      ur: "معاویہ"
+      ja: "ムーアーウィヤ"
+      id: "Muawiyah"
+
+  - source: "الأشعث بن قیس"
+    kind: name
+    note: "al-Ash'ath ibn Qays, chief of Kindah — full name only"
+    render:
+      en: "al-Ash'ath ibn Qays"
+      fa: "اشعث بن قیس"
+      ar: "الأشعث بن قیس"
+      fr: "al-Ash'ath ibn Qays"
+      es: "al-Ash'at ibn Qays"
+      pt: "al-Ash'ath ibn Qays"
+      ru: "аль-Аш'ас ибн Кайс"
+      zh: "阿沙斯·本·盖斯"
+      hi: "अशअस इब्न क़ैस"
+      ur: "اشعث بن قیس"
+      ja: "アシュアス・イブン・カイス"
+      id: "al-Asy'ats ibn Qais"
+
+  - source: "الأشعث"
+    kind: name
+    note: "al-Ash'ath alone (اعترضه الأشعث, ابن الأشعث) — no patronymic"
+    render:
+      en: "al-Ash'ath"
+      fa: "اشعث"
+      ar: "الأشعث"
+      fr: "al-Ash'ath"
+      es: "al-Ash'at"
+      pt: "al-Ash'ath"
+      ru: "аль-Аш'ас"
+      zh: "阿沙斯"
+      hi: "अशअस"
+      ur: "اشعث"
+      ja: "アシュアス"
+      id: "al-Asy'ats"
+
+  - source: "کمیل بن زیاد"
+    kind: name
+    note: "Kumayl ibn Ziyad, addressee of the famous supplication"
+    render:
+      en: "Kumayl ibn Ziyad"
+      fa: "کمیل بن زیاد"
+      ar: "کمیل بن زیاد"
+      fr: "Kumayl ibn Ziyad"
+      es: "Kumayl ibn Ziyad"
+      pt: "Kumayl ibn Ziyad"
+      ru: "Кумайль ибн Зийяд"
+      zh: "库迈勒·本·齐亚德"
+      hi: "कुमैल इब्न ज़ियाद"
+      ur: "کمیل بن زیاد"
+      ja: "クマイル・イブン・ズィヤード"
+      id: "Kumayl ibn Ziyad"
+
+  - source: "محمد بن الحنفیة"
+    kind: name
+    variants: ["محمد ابن الحنفیة"]
+    note: "'Ali's son by Khansah"
+    render:
+      en: "Muhammad ibn al-Hanafiyyah"
+      fa: "محمد بن الحنفیه"
+      ar: "محمد بن الحنفیة"
+      fr: "Muhammad ibn al-Hanafiyya"
+      es: "Muhammad ibn al-Hanafiyya"
+      pt: "Muhammad ibn al-Hanafiyya"
+      ru: "Мухаммад ибн аль-Ханифийя"
+      zh: "穆罕默德·本·哈尼菲叶"
+      hi: "मुहम्मद इब्न अल-हनफ़िय्या"
+      ur: "محمد بن الحنفیہ"
+      ja: "ムハンマド・イブン・アル＝ハナフィーヤ"
+      id: "Muhammad ibn al-Hanafiyyah"
+
+  - source: "بن عباس"
+    kind: name
+    variants: ["ابن عباس"]
+    note: "'Abdullah ibn 'Abbas, cousin of the Prophet"
+    render:
+      en: "Ibn Abbas"
+      fa: "ابن عباس"
+      ar: "بن عباس"
+      fr: "Ibn Abbas"
+      es: "Ibn Abbas"
+      pt: "Ibn Abbas"
+      ru: "Ибн Аббас"
+      zh: "伊本·阿巴斯"
+      hi: "इब्न अब्बास"
+      ur: "ابن عباس"
+      ja: "イブン・アッバース"
+      id: "Ibnu Abbas"
