@@ -1,0 +1,21 @@
+{
+ "schema": "eshia.lang-branch/v1",
+ "language": "ru",
+ "label": "Русский",
+ "source_language": "ar",
+ "translator": null,
+ "model": "recorded in segments.json",
+ "contents": {
+  "chapters": 1058,
+  "blocks": 2539
+ },
+ "files": [
+  {
+   "file": "book.json",
+   "bytes": 1717663,
+   "sha256": "055009a33e971f184f7bca32a510aac58503fac1de0f0205fdaf99be95ea2dbc"
+  }
+ ],
+ "created": "2026-12-21",
+ "note": "Translation of content/ar/ from the main branch. Read back by tools/bookio.py; never merged into main."
+}
