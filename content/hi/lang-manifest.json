@@ -1,0 +1,21 @@
+{
+ "schema": "eshia.lang-branch/v1",
+ "language": "hi",
+ "label": "हिन्दी",
+ "source_language": "ar",
+ "translator": null,
+ "model": "recorded in segments.json",
+ "contents": {
+  "chapters": 1058,
+  "blocks": 2539
+ },
+ "files": [
+  {
+   "file": "book.json",
+   "bytes": 2441970,
+   "sha256": "5e231f4741d42c1638ae5bb72ff828ffe1f26778524f33f0be2569425eeb4530"
+  }
+ ],
+ "created": "2026-12-21",
+ "note": "Translation of content/ar/ from the main branch. Read back by tools/bookio.py; never merged into main."
+}
