@@ -47,18 +47,18 @@ hero:
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">纳赫吉·巴拉加</span></a></li>
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">沙里夫·拉迪的序言</span></a></li>
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">信士的长官(愿主赐他平安)的演讲</span></a></li>
-    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">1- 他的(愿主赐他平安)一篇演讲，其中提及天地创造之始与阿丹的被造，其中亦提及朝觐，并包含对真主的赞颂、世界的创造、天使的创造、众先知的选拔、先知的奉命出使、古兰经 (the Holy Qur'an)以及教法律例。</span></a></li>
+    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">1- 他的(愿主赐他平安)一篇演讲，其中提及天地创造之始与阿丹的被造，其中亦提及朝觐，并包含对真主的赞颂、世界的创造、天使的创造、众先知的选拔、先知的奉命出使、古兰经以及教法律例。</span></a></li>
     <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">世界的创造</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">天使的被造</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">阿丹(愿主赐他平安)被造的描述</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">众先知的遴选</span></a></li>
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">先知的奉使命</span></a></li>
-    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)与教法律例</span></a></li>
+    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">古兰经与教法律例</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">其中一段论及朝觐：</span></a></li>
-    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">2——出自他(愿主赐他平安)的一篇 sermon，在他从锡芬返回之后。其中论及奉命为使者之前人们的状况、先知家属的品格，以及另一类人的品格。</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">2——出自他(愿主赐他平安)的一篇演讲，在他从锡芬返回之后。其中论及奉命为使者之前人们的状况、先知家属的品格，以及另一类人的品格。</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">其中一段是指先知家属(愿主福安之及其家属)：</span></a></li>
     <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">其中一段是指另一类人：</span></a></li>
-    <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">3——出自他(愿主赐他平安)的一篇 sermon，即著名的“什格希格叶”。其中包括对哈里发事务的抱怨，然后是他宁愿对此隐忍的取舍，最后是人们对他的宣誓效忠。</span></a></li>
+    <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">3——出自他(愿主赐他平安)的一篇演讲，即著名的“什格希格叶”。其中包括对哈里发事务的抱怨，然后是他宁愿对此隐忍的取舍，最后是人们对他的宣誓效忠。</span></a></li>
     <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">宁择忍耐</span></a></li>
     <li><a class="eshia-toc-link" href="./017-ch-017/"><span class="eshia-toc-num">17</span><span class="eshia-toc-title">向阿里的宣誓效忠</span></a></li>
     <li><a class="eshia-toc-link" href="./018-ch-018/"><span class="eshia-toc-num">18</span><span class="eshia-toc-title">4- 选自他(愿主赐他平安)的另一篇讲辞</span></a></li>
@@ -80,9 +80,9 @@ hero:
     <li><a class="eshia-toc-link" href="./034-ch-034/"><span class="eshia-toc-num">34</span><span class="eshia-toc-title">17- 他的(愿主赐他平安)一段言论，论及那些冒充在社群中裁判之任而实不堪此任者。其中说：真主最憎恶的受造者有两类。</span></a></li>
     <li><a class="eshia-toc-link" href="./035-ch-035/"><span class="eshia-toc-num">35</span><span class="eshia-toc-title">第一类</span></a></li>
     <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">第二类</span></a></li>
-    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">18- 他的(愿主赐他平安)一段言论，论及对学者们在教法律例上分歧的谴责。其中他谴责意见派，并将宗教事务中的裁判权委归古兰经 (the Holy Qur'an)。</span></a></li>
+    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">18- 他的(愿主赐他平安)一段言论，论及对学者们在教法律例上分歧的谴责。其中他谴责意见派，并将宗教事务中的裁判权委归古兰经。</span></a></li>
     <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">对意见派的谴责</span></a></li>
-    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">裁判权归于古兰经 (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">裁判权归于古兰经</span></a></li>
     <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">19- 他的(愿主赐他平安)一段言论，是他在库法讲坛上宣讲时对阿沙斯·本·盖斯说的。当他讲到某处时，阿沙斯打断了他，说：“信士的长官啊，这事是对你不利，而不是对你有利的。”于是他(愿主赐他平安)垂目看了他一眼，然后说：</span></a></li>
     <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">20- 他的(愿主赐他平安)一段言论，其中他警醒人们远离疏忽，并提醒人们奔向真主。</span></a></li>
     <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">21- 他的(愿主赐他平安)另一篇训辞，这是一段涵括劝诫与智慧的言辞。</span></a></li>
@@ -201,13 +201,13 @@ hero:
     <li><a class="eshia-toc-link" href="./155-ch-155/"><span class="eshia-toc-num">155</span><span class="eshia-toc-title">90- 选自他(愿主赐他平安)的训辞，其中包含造物主的无始性与其造化的伟大，并以劝诫作结</span></a></li>
     <li><a class="eshia-toc-link" href="./156-ch-156/"><span class="eshia-toc-num">156</span><span class="eshia-toc-title">91- 选自他(愿主赐他平安)的训辞，被称为“幽影训辞”，它是他(愿主赐他平安)的宏大训辞之一</span></a></li>
     <li><a class="eshia-toc-link" href="./157-ch-157/"><span class="eshia-toc-num">157</span><span class="eshia-toc-title">描述真主(至高无上的)</span></a></li>
-    <li><a class="eshia-toc-link" href="./158-ch-158/"><span class="eshia-toc-num">158</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)中关于真主(至高无上的)的属性</span></a></li>
+    <li><a class="eshia-toc-link" href="./158-ch-158/"><span class="eshia-toc-num">158</span><span class="eshia-toc-title">古兰经中关于真主(至高无上的)的属性</span></a></li>
     <li><a class="eshia-toc-link" href="./159-ch-159/"><span class="eshia-toc-num">159</span><span class="eshia-toc-title">其中论及天的属性</span></a></li>
     <li><a class="eshia-toc-link" href="./160-ch-160/"><span class="eshia-toc-num">160</span><span class="eshia-toc-title">其中论及天使的属性</span></a></li>
     <li><a class="eshia-toc-link" href="./161-ch-161/"><span class="eshia-toc-num">161</span><span class="eshia-toc-title">其中论及大地及其在水上的铺展。</span></a></li>
     <li><a class="eshia-toc-link" href="./162-ch-162/"><span class="eshia-toc-num">162</span><span class="eshia-toc-title">祈祷词</span></a></li>
     <li><a class="eshia-toc-link" href="./163-ch-163/"><span class="eshia-toc-num">163</span><span class="eshia-toc-title">92——选自他(愿主赐他平安)的言辞：当奥斯曼(愿主喜悦他)被杀之后，人们欲向他宣誓效忠之时</span></a></li>
-    <li><a class="eshia-toc-link" href="./164-ch-164/"><span class="eshia-toc-num">164</span><span class="eshia-toc-title">93——选自他(愿主赐他平安)的一篇 sermon，其中信士的长官提醒人们注意自己的尊贵与知识，并阐明伍麦叶人的纷乱。</span></a></li>
+    <li><a class="eshia-toc-link" href="./164-ch-164/"><span class="eshia-toc-num">164</span><span class="eshia-toc-title">93——选自他(愿主赐他平安)的一篇演讲，其中信士的长官提醒人们注意自己的尊贵与知识，并阐明伍麦叶人的纷乱。</span></a></li>
     <li><a class="eshia-toc-link" href="./165-ch-165/"><span class="eshia-toc-num">165</span><span class="eshia-toc-title">94- 他的(愿主赐他平安)训辞之一，其中他描述真主(至高无上的)，然后阐明尊贵的使者及其圣裔的优越，然后劝诫世人</span></a></li>
     <li><a class="eshia-toc-link" href="./166-ch-166/"><span class="eshia-toc-num">166</span><span class="eshia-toc-title">真主(至高无上的)</span></a></li>
     <li><a class="eshia-toc-link" href="./167-ch-167/"><span class="eshia-toc-num">167</span><span class="eshia-toc-title">其中论述众先知的描述</span></a></li>
@@ -254,12 +254,12 @@ hero:
     <li><a class="eshia-toc-link" href="./208-ch-208/"><span class="eshia-toc-num">208</span><span class="eshia-toc-title">圣裔</span></a></li>
     <li><a class="eshia-toc-link" href="./209-ch-209/"><span class="eshia-toc-num">209</span><span class="eshia-toc-title">110- 他的另一篇辞章 (愿主赐他平安)，论宗教的支柱</span></a></li>
     <li><a class="eshia-toc-link" href="./210-ch-210/"><span class="eshia-toc-num">210</span><span class="eshia-toc-title">伊斯兰</span></a></li>
-    <li><a class="eshia-toc-link" href="./211-ch-211/"><span class="eshia-toc-num">211</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an) 的尊贵</span></a></li>
+    <li><a class="eshia-toc-link" href="./211-ch-211/"><span class="eshia-toc-num">211</span><span class="eshia-toc-title">古兰经的尊贵</span></a></li>
     <li><a class="eshia-toc-link" href="./212-ch-212/"><span class="eshia-toc-num">212</span><span class="eshia-toc-title">111- 他的另一篇辞章 (愿主赐他平安)，论斥责今世</span></a></li>
     <li><a class="eshia-toc-link" href="./213-ch-213/"><span class="eshia-toc-num">213</span><span class="eshia-toc-title">112- 出自他(愿主赐他平安)的一篇讲辞，其中提到掌管死亡的天使、灵魂的收取，以及受造物无力描述真主。</span></a></li>
     <li><a class="eshia-toc-link" href="./214-ch-214/"><span class="eshia-toc-num">214</span><span class="eshia-toc-title">113- 选自他(愿主赐他平安)的讲辞，论谴责今世</span></a></li>
     <li><a class="eshia-toc-link" href="./215-ch-215/"><span class="eshia-toc-num">215</span><span class="eshia-toc-title">114- 选自他(愿主赐他平安)的讲辞，其中有对人们的劝诫</span></a></li>
-    <li><a class="eshia-toc-link" href="./216-ch-216/"><span class="eshia-toc-num">216</span><span class="eshia-toc-title">115——出自他(愿主赐他平安)关于求雨的 sermon。</span></a></li>
+    <li><a class="eshia-toc-link" href="./216-ch-216/"><span class="eshia-toc-num">216</span><span class="eshia-toc-title">115——出自他(愿主赐他平安)关于求雨的演讲。</span></a></li>
     <li><a class="eshia-toc-link" href="./217-ch-217/"><span class="eshia-toc-num">217</span><span class="eshia-toc-title">此讲辞中难词的释义</span></a></li>
     <li><a class="eshia-toc-link" href="./218-ch-218/"><span class="eshia-toc-num">218</span><span class="eshia-toc-title">116- 他的另一篇讲辞 (愿主赐他平安)，其中他劝诫自己的同伴</span></a></li>
     <li><a class="eshia-toc-link" href="./219-ch-219/"><span class="eshia-toc-num">219</span><span class="eshia-toc-title">117- 他的另一段言辞 (愿主赐他平安)，其中他斥责那些在财产与自身上吝啬的人</span></a></li>
@@ -281,9 +281,9 @@ hero:
     <li><a class="eshia-toc-link" href="./235-ch-235/"><span class="eshia-toc-num">235</span><span class="eshia-toc-title">132- 他的(愿主赐他平安)另一篇演说，他在其中劝诫人们，并劝人弃绝今世。</span></a></li>
     <li><a class="eshia-toc-link" href="./236-ch-236/"><span class="eshia-toc-num">236</span><span class="eshia-toc-title">赞颂真主</span></a></li>
     <li><a class="eshia-toc-link" href="./237-ch-237/"><span class="eshia-toc-num">237</span><span class="eshia-toc-title">对人们的劝诫</span></a></li>
-    <li><a class="eshia-toc-link" href="./238-ch-238/"><span class="eshia-toc-num">238</span><span class="eshia-toc-title">133- 他的(愿主赐他平安)另一篇演说，他在其中颂扬真主——赞他超绝，并提及古兰经 (the Holy Qur'an)与先知，且劝诫人们。</span></a></li>
+    <li><a class="eshia-toc-link" href="./238-ch-238/"><span class="eshia-toc-num">238</span><span class="eshia-toc-title">133- 他的(愿主赐他平安)另一篇演说，他在其中颂扬真主——赞他超绝，并提及古兰经与先知，且劝诫人们。</span></a></li>
     <li><a class="eshia-toc-link" href="./239-ch-239/"><span class="eshia-toc-num">239</span><span class="eshia-toc-title">真主(至高无上的)的伟大</span></a></li>
-    <li><a class="eshia-toc-link" href="./240-ch-240/"><span class="eshia-toc-num">240</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./240-ch-240/"><span class="eshia-toc-num">240</span><span class="eshia-toc-title">古兰经</span></a></li>
     <li><a class="eshia-toc-link" href="./241-ch-241/"><span class="eshia-toc-num">241</span><span class="eshia-toc-title">真主的使者</span></a></li>
     <li><a class="eshia-toc-link" href="./242-ch-242/"><span class="eshia-toc-num">242</span><span class="eshia-toc-title">今世</span></a></li>
     <li><a class="eshia-toc-link" href="./243-ch-243/"><span class="eshia-toc-num">243</span><span class="eshia-toc-title">对人们的劝诫</span></a></li>
@@ -335,9 +335,9 @@ hero:
     <li><a class="eshia-toc-link" href="./289-ch-289/"><span class="eshia-toc-num">289</span><span class="eshia-toc-title">他以此向巴士拉人发表讲话，述说征战劫难之事</span></a></li>
     <li><a class="eshia-toc-link" href="./290-ch-290/"><span class="eshia-toc-num">290</span><span class="eshia-toc-title">对信仰的描述</span></a></li>
     <li><a class="eshia-toc-link" href="./291-ch-291/"><span class="eshia-toc-num">291</span><span class="eshia-toc-title">复活日坟中之人的情状</span></a></li>
-    <li><a class="eshia-toc-link" href="./292-ch-292/"><span class="eshia-toc-num">292</span><span class="eshia-toc-title">157——摘自他(愿主赐他平安)的一篇 sermon，其中他勉励人们敬畏真主。</span></a></li>
-    <li><a class="eshia-toc-link" href="./293-ch-293/"><span class="eshia-toc-num">293</span><span class="eshia-toc-title">158——摘自他(愿主赐他平安)的一篇 sermon，其中他提醒人们注意至大先知的尊贵与古兰经 (the Holy Qur'an) 的尊贵，然后论及伍麦叶王朝的状况。</span></a></li>
-    <li><a class="eshia-toc-link" href="./294-ch-294/"><span class="eshia-toc-num">294</span><span class="eshia-toc-title">先知与古兰经 (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./292-ch-292/"><span class="eshia-toc-num">292</span><span class="eshia-toc-title">157——摘自他(愿主赐他平安)的一篇演讲，其中他勉励人们敬畏真主。</span></a></li>
+    <li><a class="eshia-toc-link" href="./293-ch-293/"><span class="eshia-toc-num">293</span><span class="eshia-toc-title">158——摘自他(愿主赐他平安)的一篇演讲，其中他提醒人们注意至大先知的尊贵与古兰经的尊贵，然后论及伍麦叶王朝的状况。</span></a></li>
+    <li><a class="eshia-toc-link" href="./294-ch-294/"><span class="eshia-toc-num">294</span><span class="eshia-toc-title">先知与古兰经</span></a></li>
     <li><a class="eshia-toc-link" href="./295-ch-295/"><span class="eshia-toc-num">295</span><span class="eshia-toc-title">倭马亚人的王朝</span></a></li>
     <li><a class="eshia-toc-link" href="./296-ch-296/"><span class="eshia-toc-num">296</span><span class="eshia-toc-title">159- 选自他(愿主赐他平安)的演讲，他在其中阐明了自己对臣民的善待</span></a></li>
     <li><a class="eshia-toc-link" href="./297-ch-297/"><span class="eshia-toc-num">297</span><span class="eshia-toc-title">160- 选自他(愿主赐他平安)的演讲</span></a></li>
@@ -387,13 +387,13 @@ hero:
     <li><a class="eshia-toc-link" href="./341-ch-341/"><span class="eshia-toc-num">341</span><span class="eshia-toc-title">今世之卑微</span></a></li>
     <li><a class="eshia-toc-link" href="./342-ch-342/"><span class="eshia-toc-num">342</span><span class="eshia-toc-title">174——出自他(愿主赐他平安)关于塔勒哈之言；当他听闻塔勒哈与祖拜尔出往巴士拉欲与他交战时，他曾如此说：</span></a></li>
     <li><a class="eshia-toc-link" href="./343-ch-343/"><span class="eshia-toc-num">343</span><span class="eshia-toc-title">175——出自他(愿主赐他平安)的一篇训诫辞，其中阐明了他与真主的使者的亲近关系。</span></a></li>
-    <li><a class="eshia-toc-link" href="./344-ch-344/"><span class="eshia-toc-num">344</span><span class="eshia-toc-title">176- 他的另一篇演讲 (愿主赐他平安)，其中他劝诫世人，阐明古兰经 (the Holy Qur'an)的优越性，并禁止异端。</span></a></li>
+    <li><a class="eshia-toc-link" href="./344-ch-344/"><span class="eshia-toc-num">344</span><span class="eshia-toc-title">176- 他的另一篇演讲 (愿主赐他平安)，其中他劝诫世人，阐明古兰经的优越性，并禁止异端。</span></a></li>
     <li><a class="eshia-toc-link" href="./345-ch-345/"><span class="eshia-toc-num">345</span><span class="eshia-toc-title">劝诫世人</span></a></li>
-    <li><a class="eshia-toc-link" href="./346-ch-346/"><span class="eshia-toc-num">346</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)的优越性</span></a></li>
+    <li><a class="eshia-toc-link" href="./346-ch-346/"><span class="eshia-toc-num">346</span><span class="eshia-toc-title">古兰经的优越性</span></a></li>
     <li><a class="eshia-toc-link" href="./347-ch-347/"><span class="eshia-toc-num">347</span><span class="eshia-toc-title">勉励实行</span></a></li>
     <li><a class="eshia-toc-link" href="./348-ch-348/"><span class="eshia-toc-num">348</span><span class="eshia-toc-title">对世人的告诫</span></a></li>
     <li><a class="eshia-toc-link" href="./349-ch-349/"><span class="eshia-toc-num">349</span><span class="eshia-toc-title">禁止异端创新</span></a></li>
-    <li><a class="eshia-toc-link" href="./350-ch-350/"><span class="eshia-toc-num">350</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./350-ch-350/"><span class="eshia-toc-num">350</span><span class="eshia-toc-title">古兰经</span></a></li>
     <li><a class="eshia-toc-link" href="./351-ch-351/"><span class="eshia-toc-num">351</span><span class="eshia-toc-title">不义的种类</span></a></li>
     <li><a class="eshia-toc-link" href="./352-ch-352/"><span class="eshia-toc-num">352</span><span class="eshia-toc-title">恪守服从</span></a></li>
     <li><a class="eshia-toc-link" href="./353-ch-353/"><span class="eshia-toc-num">353</span><span class="eshia-toc-title">177- 选自他(愿主赐他平安)关于两位仲裁者含义的言辞</span></a></li>
@@ -407,8 +407,8 @@ hero:
     <li><a class="eshia-toc-link" href="./361-ch-361/"><span class="eshia-toc-num">361</span><span class="eshia-toc-title">独一的真主</span></a></li>
     <li><a class="eshia-toc-link" href="./362-ch-362/"><span class="eshia-toc-num">362</span><span class="eshia-toc-title">回归赞颂</span></a></li>
     <li><a class="eshia-toc-link" href="./363-ch-363/"><span class="eshia-toc-num">363</span><span class="eshia-toc-title">以敬畏相劝诫</span></a></li>
-    <li><a class="eshia-toc-link" href="./364-ch-364/"><span class="eshia-toc-num">364</span><span class="eshia-toc-title">183- 选自他(愿主赐他平安)的一篇演讲，论真主的能力、论古兰经 (the Holy Qur'an)的优越性，以及论以敬畏真主(至高无上的)相嘱托</span></a></li>
-    <li><a class="eshia-toc-link" href="./365-ch-365/"><span class="eshia-toc-num">365</span><span class="eshia-toc-title">古兰经 (the Holy Qur'an)的优越性</span></a></li>
+    <li><a class="eshia-toc-link" href="./364-ch-364/"><span class="eshia-toc-num">364</span><span class="eshia-toc-title">183- 选自他(愿主赐他平安)的一篇演讲，论真主的能力、论古兰经的优越性，以及论以敬畏真主(至高无上的)相嘱托</span></a></li>
+    <li><a class="eshia-toc-link" href="./365-ch-365/"><span class="eshia-toc-num">365</span><span class="eshia-toc-title">古兰经的优越性</span></a></li>
     <li><a class="eshia-toc-link" href="./366-ch-366/"><span class="eshia-toc-num">366</span><span class="eshia-toc-title">以敬畏相嘱托</span></a></li>
     <li><a class="eshia-toc-link" href="./367-ch-367/"><span class="eshia-toc-num">367</span><span class="eshia-toc-title">184- 他(愿主赐他平安)的一段言辞，是他对白尔吉·本·穆斯希尔·塔伊(al-Burj b. Mushir al-Ta'i)所说的——当时此人在他能听见的地方说：「除真主外别无裁决」，而此人属于哈瓦利吉派。</span></a></li>
     <li><a class="eshia-toc-link" href="./368-ch-368/"><span class="eshia-toc-num">368</span><span class="eshia-toc-title">185- 他(愿主赐他平安)的一篇讲辞，他在其中赞颂真主，称颂他的使者，并描述一种动物的创造。</span></a></li>
@@ -417,15 +417,15 @@ hero:
     <li><a class="eshia-toc-link" href="./371-ch-371/"><span class="eshia-toc-num">371</span><span class="eshia-toc-title">其中一篇：论各类动物的创造之属性</span></a></li>
     <li><a class="eshia-toc-link" href="./372-ch-372/"><span class="eshia-toc-num">372</span><span class="eshia-toc-title">天地的创造</span></a></li>
     <li><a class="eshia-toc-link" href="./373-ch-373/"><span class="eshia-toc-num">373</span><span class="eshia-toc-title">蝗虫的创造</span></a></li>
-    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- 选自他(愿主赐他平安)关于认主独一 (tawhid)的宣讲辞，此篇宣讲辞所汇集的学问根本，非其他宣讲辞所能汇集。</span></a></li>
+    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- 选自他(愿主赐他平安)关于认主独一的宣讲辞，此篇宣讲辞所汇集的学问根本，非其他宣讲辞所能汇集。</span></a></li>
     <li><a class="eshia-toc-link" href="./375-ch-375/"><span class="eshia-toc-num">375</span><span class="eshia-toc-title">187- 出自他(愿主赐他平安)的演说，此篇论及战乱。</span></a></li>
     <li><a class="eshia-toc-link" href="./376-ch-376/"><span class="eshia-toc-num">376</span><span class="eshia-toc-title">188- 出自他(愿主赐他平安)的演说，是关于若干事务的劝嘱。</span></a></li>
     <li><a class="eshia-toc-link" href="./377-ch-377/"><span class="eshia-toc-num">377</span><span class="eshia-toc-title">敬畏真主</span></a></li>
     <li><a class="eshia-toc-link" href="./378-ch-378/"><span class="eshia-toc-num">378</span><span class="eshia-toc-title">死亡</span></a></li>
     <li><a class="eshia-toc-link" href="./379-ch-379/"><span class="eshia-toc-num">379</span><span class="eshia-toc-title">迅速消逝</span></a></li>
-    <li><a class="eshia-toc-link" href="./380-ch-380/"><span class="eshia-toc-num">380</span><span class="eshia-toc-title">189- 出自他(愿主赐他平安)的言论，论信仰与希吉拉 (Hijra)的义务。</span></a></li>
+    <li><a class="eshia-toc-link" href="./380-ch-380/"><span class="eshia-toc-num">380</span><span class="eshia-toc-title">189- 出自他(愿主赐他平安)的言论，论信仰与希吉拉的义务。</span></a></li>
     <li><a class="eshia-toc-link" href="./381-ch-381/"><span class="eshia-toc-num">381</span><span class="eshia-toc-title">信仰的类别</span></a></li>
-    <li><a class="eshia-toc-link" href="./382-ch-382/"><span class="eshia-toc-num">382</span><span class="eshia-toc-title">希吉拉 (Hijra)的义务</span></a></li>
+    <li><a class="eshia-toc-link" href="./382-ch-382/"><span class="eshia-toc-num">382</span><span class="eshia-toc-title">希吉拉的义务</span></a></li>
     <li><a class="eshia-toc-link" href="./383-ch-383/"><span class="eshia-toc-num">383</span><span class="eshia-toc-title">信仰的甘霖</span></a></li>
     <li><a class="eshia-toc-link" href="./384-ch-384/"><span class="eshia-toc-num">384</span><span class="eshia-toc-title">受遗命者的知识</span></a></li>
     <li><a class="eshia-toc-link" href="./385-ch-385/"><span class="eshia-toc-num">385</span><span class="eshia-toc-title">190- 他(愿主赐他平安)的一篇讲辞：他在其中赞颂真主、赞颂其先知，并以敬畏劝诫。</span></a></li>
@@ -462,11 +462,11 @@ hero:
     <li><a class="eshia-toc-link" href="./416-ch-416/"><span class="eshia-toc-num">416</span><span class="eshia-toc-title">先知的被派遣</span></a></li>
     <li><a class="eshia-toc-link" href="./417-ch-417/"><span class="eshia-toc-num">417</span><span class="eshia-toc-title">以弃世为劝诫</span></a></li>
     <li><a class="eshia-toc-link" href="./418-ch-418/"><span class="eshia-toc-num">418</span><span class="eshia-toc-title">197- 他的另一段言辞 (愿主赐他平安)，其中他提醒人们其德位，以使其言语、命令与禁令被接受。</span></a></li>
-    <li><a class="eshia-toc-link" href="./419-ch-419/"><span class="eshia-toc-num">419</span><span class="eshia-toc-title">198- 他的另一篇讲辞 (愿主赐他平安)，其中他提醒人们真主的知识包罗一切细微之事，然后劝勉人们敬畏真主，并阐明伊斯兰与古兰经 (the Holy Qur'an) 的优越性。</span></a></li>
+    <li><a class="eshia-toc-link" href="./419-ch-419/"><span class="eshia-toc-num">419</span><span class="eshia-toc-title">198- 他的另一篇讲辞 (愿主赐他平安)，其中他提醒人们真主的知识包罗一切细微之事，然后劝勉人们敬畏真主，并阐明伊斯兰与古兰经的优越性。</span></a></li>
     <li><a class="eshia-toc-link" href="./420-ch-420/"><span class="eshia-toc-num">420</span><span class="eshia-toc-title">嘱命敬畏真主</span></a></li>
     <li><a class="eshia-toc-link" href="./421-ch-421/"><span class="eshia-toc-num">421</span><span class="eshia-toc-title">伊斯兰的优越性</span></a></li>
     <li><a class="eshia-toc-link" href="./422-ch-422/"><span class="eshia-toc-num">422</span><span class="eshia-toc-title">伟大的使者</span></a></li>
-    <li><a class="eshia-toc-link" href="./423-ch-423/"><span class="eshia-toc-num">423</span><span class="eshia-toc-title">尊贵的古兰经 (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./423-ch-423/"><span class="eshia-toc-num">423</span><span class="eshia-toc-title">尊贵的古兰经</span></a></li>
     <li><a class="eshia-toc-link" href="./424-ch-424/"><span class="eshia-toc-num">424</span><span class="eshia-toc-title">199- 他(愿主赐他平安)的一段言辞，他曾以此告诫自己的同伴们</span></a></li>
     <li><a class="eshia-toc-link" href="./425-ch-425/"><span class="eshia-toc-num">425</span><span class="eshia-toc-title">礼拜</span></a></li>
     <li><a class="eshia-toc-link" href="./426-ch-426/"><span class="eshia-toc-num">426</span><span class="eshia-toc-title">天课</span></a></li>
@@ -482,7 +482,7 @@ hero:
     <li><a class="eshia-toc-link" href="./436-ch-436/"><span class="eshia-toc-num">436</span><span class="eshia-toc-title">207- 他的另一段言辞(愿主赐他平安)，是在锡芬的某些日子里说的，当时他看见自己的儿子哈桑(愿主赐他平安)急于奔赴战场。</span></a></li>
     <li><a class="eshia-toc-link" href="./437-ch-437/"><span class="eshia-toc-num">437</span><span class="eshia-toc-title">208- 他的另一段言辞(愿主赐他平安)，是在仲裁之事上其同伴们对他发生骚动时所说的。</span></a></li>
     <li><a class="eshia-toc-link" href="./438-ch-438/"><span class="eshia-toc-num">438</span><span class="eshia-toc-title">209- 他的另一段言辞(愿主赐他平安)，是在巴士拉说的。当时他去探望自己的同伴阿拉·本·齐亚德·哈里西(al-‘Ala’ ibn Ziyad al-Harithi)，见其宅邸宽广，便说：</span></a></li>
-    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- 他的另一段言辞(愿主赐他平安)。当时有人向他询问有关异端的圣训 (hadith)传闻，以及人们手中流传的不同报道，他(愿主赐他平安)说：</span></a></li>
+    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- 他的另一段言辞(愿主赐他平安)。当时有人向他询问有关异端的圣训传闻，以及人们手中流传的不同报道，他(愿主赐他平安)说：</span></a></li>
     <li><a class="eshia-toc-link" href="./440-ch-440/"><span class="eshia-toc-num">440</span><span class="eshia-toc-title">伪信者</span></a></li>
     <li><a class="eshia-toc-link" href="./441-ch-441/"><span class="eshia-toc-num">441</span><span class="eshia-toc-title">犯错者</span></a></li>
     <li><a class="eshia-toc-link" href="./442-ch-442/"><span class="eshia-toc-num">442</span><span class="eshia-toc-title">存疑之人</span></a></li>
@@ -491,11 +491,11 @@ hero:
     <li><a class="eshia-toc-link" href="./445-ch-445/"><span class="eshia-toc-num">445</span><span class="eshia-toc-title">212- 选自他(愿主赐他平安)的训辞，他当时以此激励他的同伴们去与沙姆人作战</span></a></li>
     <li><a class="eshia-toc-link" href="./446-ch-446/"><span class="eshia-toc-num">446</span><span class="eshia-toc-title">213- 选自他(愿主赐他平安)的训辞，论颂扬真主与尊崇真主</span></a></li>
     <li><a class="eshia-toc-link" href="./447-ch-447/"><span class="eshia-toc-num">447</span><span class="eshia-toc-title">其中论及先知(愿主福安之及其家属)的部分：</span></a></li>
-    <li><a class="eshia-toc-link" href="./448-ch-448/"><span class="eshia-toc-num">448</span><span class="eshia-toc-title">214——出自他(愿主赐他平安)的一篇 sermon，其中他描述了真主的使者的本质，描述了学者们，并以敬畏劝诫。</span></a></li>
+    <li><a class="eshia-toc-link" href="./448-ch-448/"><span class="eshia-toc-num">448</span><span class="eshia-toc-title">214——出自他(愿主赐他平安)的一篇演讲，其中他描述了真主的使者的本质，描述了学者们，并以敬畏劝诫。</span></a></li>
     <li><a class="eshia-toc-link" href="./449-ch-449/"><span class="eshia-toc-num">449</span><span class="eshia-toc-title">学者的特征</span></a></li>
     <li><a class="eshia-toc-link" href="./450-ch-450/"><span class="eshia-toc-num">450</span><span class="eshia-toc-title">以敬畏进行的劝诫</span></a></li>
     <li><a class="eshia-toc-link" href="./451-ch-451/"><span class="eshia-toc-num">451</span><span class="eshia-toc-title">215——出自他(愿主赐他平安)的一篇祈祷，他常常以此祈祷。</span></a></li>
-    <li><a class="eshia-toc-link" href="./452-ch-452/"><span class="eshia-toc-num">452</span><span class="eshia-toc-title">216——出自他(愿主赐他平安)在锡芬所作的一篇 sermon。</span></a></li>
+    <li><a class="eshia-toc-link" href="./452-ch-452/"><span class="eshia-toc-num">452</span><span class="eshia-toc-title">216——出自他(愿主赐他平安)在锡芬所作的一篇演讲。</span></a></li>
     <li><a class="eshia-toc-link" href="./453-ch-453/"><span class="eshia-toc-num">453</span><span class="eshia-toc-title">统治者的权利与臣民的权利</span></a></li>
     <li><a class="eshia-toc-link" href="./454-ch-454/"><span class="eshia-toc-num">454</span><span class="eshia-toc-title">217- 他的另一篇言辞(愿主赐他平安)，关于申诉与抱怨古莱什</span></a></li>
     <li><a class="eshia-toc-link" href="./455-ch-455/"><span class="eshia-toc-num">455</span><span class="eshia-toc-title">218——他(愿主赐他平安)关于前往巴士拉与之交战者的言辞。</span></a></li>
@@ -519,7 +519,7 @@ hero:
     <li><a class="eshia-toc-link" href="./473-ch-473/"><span class="eshia-toc-num">473</span><span class="eshia-toc-title">时代的败坏</span></a></li>
     <li><a class="eshia-toc-link" href="./474-ch-474/"><span class="eshia-toc-num">474</span><span class="eshia-toc-title">234- 他的(愿主赐他平安)另一段话</span></a></li>
     <li><a class="eshia-toc-link" href="./475-ch-475/"><span class="eshia-toc-num">475</span><span class="eshia-toc-title">235- 他的(愿主赐他平安)另一段话，是他在亲自为真主的使者(愿主福安之及其家属)洗浴并料理后事时所说的。</span></a></li>
-    <li><a class="eshia-toc-link" href="./476-ch-476/"><span class="eshia-toc-num">476</span><span class="eshia-toc-title">236- 他的(愿主赐他平安)另一段话，其中简述了他在真主的使者(愿主福安之及其家属)希吉拉 (Hijra)之后、追随他之前的经历。</span></a></li>
+    <li><a class="eshia-toc-link" href="./476-ch-476/"><span class="eshia-toc-num">476</span><span class="eshia-toc-title">236- 他的(愿主赐他平安)另一段话，其中简述了他在真主的使者(愿主福安之及其家属)希吉拉之后、追随他之前的经历。</span></a></li>
     <li><a class="eshia-toc-link" href="./477-ch-477/"><span class="eshia-toc-num">477</span><span class="eshia-toc-title">237- 他的(愿主赐他平安)另一篇讲辞，论及争先赴于善功。</span></a></li>
     <li><a class="eshia-toc-link" href="./478-ch-478/"><span class="eshia-toc-num">478</span><span class="eshia-toc-title">238- 他的(愿主赐他平安)另一段话，论及两位仲裁人的事，并谴责沙姆人。</span></a></li>
     <li><a class="eshia-toc-link" href="./479-ch-479/"><span class="eshia-toc-num">479</span><span class="eshia-toc-title">239- 选自他(愿主赐他平安)的讲辞，他在其中提及穆罕默德(愿主福安之及其家属)的家属</span></a></li>

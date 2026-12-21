@@ -47,13 +47,13 @@ hero:
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">नहज अल-बलाग़ा</span></a></li>
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">शरीफ़ रज़ी की प्रस्तावना</span></a></li>
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">मोमिनों का अमीर (उन पर शांति हो) के ख़ुत्बे</span></a></li>
-    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">1- और उनका (अ.स.) एक ख़ुत्बा, जिसमें वे आकाश और धरती की सृष्टि के आरंभ और आदम की सृष्टि का उल्लेख करते हैं; और इसमें हज का ज़िक्र है, और इसमें अल्लाह की हम्द, संसार की सृष्टि, फ़रिश्तों की सृष्टि, नबियों का चयन, नबी का प्रेषण, पवित्र क़ुरान (the Holy Qur'an) और शरीअत के अहकाम शामिल हैं</span></a></li>
+    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">1- और उनका (अ.स.) एक ख़ुत्बा, जिसमें वे आकाश और धरती की सृष्टि के आरंभ और आदम की सृष्टि का उल्लेख करते हैं; और इसमें हज का ज़िक्र है, और इसमें अल्लाह की हम्द, संसार की सृष्टि, फ़रिश्तों की सृष्टि, नबियों का चयन, नबी का प्रेषण, पवित्र क़ुरान और शरीअत के अहकाम शामिल हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">संसार की सृष्टि</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">फ़रिश्तों की सृष्टि</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">आदम (उन पर शांति हो) की सृष्टि का वर्णन</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">नबियों का चयन</span></a></li>
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">नबी का प्रेषण</span></a></li>
-    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an) और शरीअत के अहकाम</span></a></li>
+    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">पवित्र क़ुरान और शरीअत के अहकाम</span></a></li>
     <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">और इनमें से हज के ज़िक्र में</span></a></li>
     <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">2- और उनकी (उन पर शांति हो) एक ख़ुत्बा से, सफ़्फ़ीन से लौटने के बाद; और इसमें रिसालत से पहले लोगों की दशा, फिर नबी के घराने का वर्णन, फिर कुछ अन्य लोगों का वर्णन है</span></a></li>
     <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">और इनमें से—अर्थात नबी (उन पर और उनके परिवार पर शांति और आशीर्वाद) के घराने से—</span></a></li>
@@ -80,9 +80,9 @@ hero:
     <li><a class="eshia-toc-link" href="./034-ch-034/"><span class="eshia-toc-num">34</span><span class="eshia-toc-title">17- और उनका (उन पर शांति हो) वह कलाम, उस व्यक्ति के वर्णन में जो उम्मत के बीच निर्णय करने का पद ग्रहण करता है जबकि वह इसके योग्य नहीं; और इसमें: अल्लाह की सृष्टि में सबसे अधिक अप्रिय दो वर्ग हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./035-ch-035/"><span class="eshia-toc-num">35</span><span class="eshia-toc-title">पहला वर्ग</span></a></li>
     <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">दूसरा वर्ग</span></a></li>
-    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">18- और उनका (उन पर शांति हो) वह कलाम, फ़तवा देने में उलेमा के मतभेद की निंदा में; और इसमें वह राय वालों की निंदा करते हैं और दीन के मामलों में निर्णय का कार्य पवित्र क़ुरान (the Holy Qur'an) के हवाले करते हैं</span></a></li>
+    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">18- और उनका (उन पर शांति हो) वह कलाम, फ़तवा देने में उलेमा के मतभेद की निंदा में; और इसमें वह राय वालों की निंदा करते हैं और दीन के मामलों में निर्णय का कार्य पवित्र क़ुरान के हवाले करते हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">राय वालों की निंदा</span></a></li>
-    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">निर्णय पवित्र क़ुरान (the Holy Qur'an) के लिए है</span></a></li>
+    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">निर्णय पवित्र क़ुरान के लिए है</span></a></li>
     <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">19- और उनका (उन पर शांति हो) वह कलाम जो उन्होंने अशअस बिन क़ैस से कहा, जब वे कूफ़े के मिंबर पर ख़ुत्बा दे रहे थे; तो उनके कुछ कलाम में एक बात आई जिस पर अशअस ने आपत्ति की और कहा: ऐ मोमिनों का अमीर, यह आपके विरुद्ध है, आपके पक्ष में नहीं। तब (उन पर शांति हो) ने अपनी दृष्टि उसकी ओर झुकाई, फिर फ़रमाया:</span></a></li>
     <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">20- और उनका (उन पर शांति हो) वह कलाम, जिसमें वह ग़फ़लत से विरत करते हैं और अल्लाह की ओर पलायन के लिए सचेत करते हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">21- और उनका (उन पर शांति हो) एक ख़ुत्बा, और यह उपदेश और हिकमत को समेटने वाला एक कथन है।</span></a></li>
@@ -201,7 +201,7 @@ hero:
     <li><a class="eshia-toc-link" href="./155-ch-155/"><span class="eshia-toc-num">155</span><span class="eshia-toc-title">90- और उनकी (उन पर शांति हो) एक ख़ुत्बा से, जिसमें सृष्टिकर्ता की प्राचीनता और उसकी रचनाओं की महानता का वर्णन है, और जिसका समापन उपदेश पर होता है</span></a></li>
     <li><a class="eshia-toc-link" href="./156-ch-156/"><span class="eshia-toc-num">156</span><span class="eshia-toc-title">91- और उनकी (उन पर शांति हो) एक ख़ुत्बा से, जो 'ख़ुत्बतुल-अशबाह' के नाम से जानी जाती है, और यह उनकी (उन पर शांति हो) महान ख़ुत्बाओं में से है</span></a></li>
     <li><a class="eshia-toc-link" href="./157-ch-157/"><span class="eshia-toc-num">157</span><span class="eshia-toc-title">अल्लाह (सर्वोच्च) का वर्णन</span></a></li>
-    <li><a class="eshia-toc-link" href="./158-ch-158/"><span class="eshia-toc-num">158</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an) में उसके (सर्वोच्च) गुण</span></a></li>
+    <li><a class="eshia-toc-link" href="./158-ch-158/"><span class="eshia-toc-num">158</span><span class="eshia-toc-title">पवित्र क़ुरान में उसके (सर्वोच्च) गुण</span></a></li>
     <li><a class="eshia-toc-link" href="./159-ch-159/"><span class="eshia-toc-num">159</span><span class="eshia-toc-title">और उसी में से आसमान की सिफ़त के बयान में</span></a></li>
     <li><a class="eshia-toc-link" href="./160-ch-160/"><span class="eshia-toc-num">160</span><span class="eshia-toc-title">और उसी में से फ़रिश्तों की सिफ़त के बयान में</span></a></li>
     <li><a class="eshia-toc-link" href="./161-ch-161/"><span class="eshia-toc-num">161</span><span class="eshia-toc-title">और इनमें से एक धरती की विशेषता और पानी पर उसके बिछाए जाने के वर्णन में है</span></a></li>
@@ -254,7 +254,7 @@ hero:
     <li><a class="eshia-toc-link" href="./208-ch-208/"><span class="eshia-toc-num">208</span><span class="eshia-toc-title">अह्ल अल-बैत (नबी का परिवार)</span></a></li>
     <li><a class="eshia-toc-link" href="./209-ch-209/"><span class="eshia-toc-num">209</span><span class="eshia-toc-title">110- और उनकी एक ख़ुत्बा (उन पर शांति हो) से, दीन के स्तंभों के विषय में</span></a></li>
     <li><a class="eshia-toc-link" href="./210-ch-210/"><span class="eshia-toc-num">210</span><span class="eshia-toc-title">इस्लाम</span></a></li>
-    <li><a class="eshia-toc-link" href="./211-ch-211/"><span class="eshia-toc-num">211</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an) की फ़ज़ीलत</span></a></li>
+    <li><a class="eshia-toc-link" href="./211-ch-211/"><span class="eshia-toc-num">211</span><span class="eshia-toc-title">पवित्र क़ुरान की फ़ज़ीलत</span></a></li>
     <li><a class="eshia-toc-link" href="./212-ch-212/"><span class="eshia-toc-num">212</span><span class="eshia-toc-title">111- और उनकी एक ख़ुत्बा (उन पर शांति हो) से, दुनिया की निंदा में</span></a></li>
     <li><a class="eshia-toc-link" href="./213-ch-213/"><span class="eshia-toc-num">213</span><span class="eshia-toc-title">112- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें उन्होंने मलिकुल मौत (मृत्यु के फ़रिश्ते), प्राण लेने, और अल्लाह के वर्णन में सृष्टि की असमर्थता का उल्लेख किया।</span></a></li>
     <li><a class="eshia-toc-link" href="./214-ch-214/"><span class="eshia-toc-num">214</span><span class="eshia-toc-title">113- और उनके (उन पर शांति हो) एक ख़ुत्बे से, दुनिया की निंदा में</span></a></li>
@@ -281,9 +281,9 @@ hero:
     <li><a class="eshia-toc-link" href="./235-ch-235/"><span class="eshia-toc-num">235</span><span class="eshia-toc-title">132- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे उपदेश देते हैं और दुनिया से विरक्ति की शिक्षा देते हैं।</span></a></li>
     <li><a class="eshia-toc-link" href="./236-ch-236/"><span class="eshia-toc-num">236</span><span class="eshia-toc-title">अल्लाह की प्रशंसा</span></a></li>
     <li><a class="eshia-toc-link" href="./237-ch-237/"><span class="eshia-toc-num">237</span><span class="eshia-toc-title">लोगों को उपदेश</span></a></li>
-    <li><a class="eshia-toc-link" href="./238-ch-238/"><span class="eshia-toc-num">238</span><span class="eshia-toc-title">133- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे अल्लाह (सर्वोच्च) की महानता का वर्णन करते हैं, पवित्र क़ुरान (the Holy Qur'an) और नबी का उल्लेख करते हैं, और लोगों को उपदेश देते हैं।</span></a></li>
+    <li><a class="eshia-toc-link" href="./238-ch-238/"><span class="eshia-toc-num">238</span><span class="eshia-toc-title">133- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे अल्लाह (सर्वोच्च) की महानता का वर्णन करते हैं, पवित्र क़ुरान और नबी का उल्लेख करते हैं, और लोगों को उपदेश देते हैं।</span></a></li>
     <li><a class="eshia-toc-link" href="./239-ch-239/"><span class="eshia-toc-num">239</span><span class="eshia-toc-title">अल्लाह (सर्वोच्च) की महानता</span></a></li>
-    <li><a class="eshia-toc-link" href="./240-ch-240/"><span class="eshia-toc-num">240</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./240-ch-240/"><span class="eshia-toc-num">240</span><span class="eshia-toc-title">पवित्र क़ुरान</span></a></li>
     <li><a class="eshia-toc-link" href="./241-ch-241/"><span class="eshia-toc-num">241</span><span class="eshia-toc-title">अल्लाह के रसूल</span></a></li>
     <li><a class="eshia-toc-link" href="./242-ch-242/"><span class="eshia-toc-num">242</span><span class="eshia-toc-title">दुनिया</span></a></li>
     <li><a class="eshia-toc-link" href="./243-ch-243/"><span class="eshia-toc-num">243</span><span class="eshia-toc-title">लोगों को उपदेश</span></a></li>
@@ -336,8 +336,8 @@ hero:
     <li><a class="eshia-toc-link" href="./290-ch-290/"><span class="eshia-toc-num">290</span><span class="eshia-toc-title">ईमान का वर्णन</span></a></li>
     <li><a class="eshia-toc-link" href="./291-ch-291/"><span class="eshia-toc-num">291</span><span class="eshia-toc-title">क़यामत में क़ब्र वालों की दशा</span></a></li>
     <li><a class="eshia-toc-link" href="./292-ch-292/"><span class="eshia-toc-num">292</span><span class="eshia-toc-title">157- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे लोगों को तक़वा पर उभारते हैं</span></a></li>
-    <li><a class="eshia-toc-link" href="./293-ch-293/"><span class="eshia-toc-num">293</span><span class="eshia-toc-title">158- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे महानतम रसूल के फ़ज़्ल, पवित्र क़ुरान (the Holy Qur'an) के फ़ज़्ल, और फिर बनू उमैय्या के राज्य की दशा पर ध्यान दिलाते हैं</span></a></li>
-    <li><a class="eshia-toc-link" href="./294-ch-294/"><span class="eshia-toc-num">294</span><span class="eshia-toc-title">नबी और पवित्र क़ुरान (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./293-ch-293/"><span class="eshia-toc-num">293</span><span class="eshia-toc-title">158- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे महानतम रसूल के फ़ज़्ल, पवित्र क़ुरान के फ़ज़्ल, और फिर बनू उमैय्या के राज्य की दशा पर ध्यान दिलाते हैं</span></a></li>
+    <li><a class="eshia-toc-link" href="./294-ch-294/"><span class="eshia-toc-num">294</span><span class="eshia-toc-title">नबी और पवित्र क़ुरान</span></a></li>
     <li><a class="eshia-toc-link" href="./295-ch-295/"><span class="eshia-toc-num">295</span><span class="eshia-toc-title">बनू उमय्या का राज्य</span></a></li>
     <li><a class="eshia-toc-link" href="./296-ch-296/"><span class="eshia-toc-num">296</span><span class="eshia-toc-title">159- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें वे अपनी प्रजा के साथ अपने उत्तम व्यवहार को स्पष्ट करते हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./297-ch-297/"><span class="eshia-toc-num">297</span><span class="eshia-toc-title">160- और उनके (उन पर शांति हो) एक ख़ुत्बे से</span></a></li>
@@ -387,13 +387,13 @@ hero:
     <li><a class="eshia-toc-link" href="./341-ch-341/"><span class="eshia-toc-num">341</span><span class="eshia-toc-title">दुनिया की तुच्छता</span></a></li>
     <li><a class="eshia-toc-link" href="./342-ch-342/"><span class="eshia-toc-num">342</span><span class="eshia-toc-title">174- और उनका (उन पर शांति हो) एक कलाम तल्हा इब्न उबायदुल्लाह के विषय में, जो उन्होंने उस समय कहा जब उन्हें तल्हा और ज़ुबैर के बसरा की ओर निकलने की ख़बर पहुँची, ताकि वे उनसे युद्ध करें।</span></a></li>
     <li><a class="eshia-toc-link" href="./343-ch-343/"><span class="eshia-toc-num">343</span><span class="eshia-toc-title">175- उनकी (उन पर शांति हो) एक ख़ुत्बे से, नसीहत में और अल्लाह के रसूल (उन पर और उनके परिवार पर शांति और आशीर्वाद) से अपनी निकटता के बयान में।</span></a></li>
-    <li><a class="eshia-toc-link" href="./344-ch-344/"><span class="eshia-toc-num">344</span><span class="eshia-toc-title">176- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे लोगों को नसीहत करते हैं, पवित्र क़ुरान (the Holy Qur'an) की फ़ज़ीलत बयान करते हैं और बिदअत से मना करते हैं</span></a></li>
+    <li><a class="eshia-toc-link" href="./344-ch-344/"><span class="eshia-toc-num">344</span><span class="eshia-toc-title">176- और उनका (उन पर शांति हो) एक ख़ुत्बा, जिसमें वे लोगों को नसीहत करते हैं, पवित्र क़ुरान की फ़ज़ीलत बयान करते हैं और बिदअत से मना करते हैं</span></a></li>
     <li><a class="eshia-toc-link" href="./345-ch-345/"><span class="eshia-toc-num">345</span><span class="eshia-toc-title">लोगों को नसीहत</span></a></li>
-    <li><a class="eshia-toc-link" href="./346-ch-346/"><span class="eshia-toc-num">346</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an) की फ़ज़ीलत</span></a></li>
+    <li><a class="eshia-toc-link" href="./346-ch-346/"><span class="eshia-toc-num">346</span><span class="eshia-toc-title">पवित्र क़ुरान की फ़ज़ीलत</span></a></li>
     <li><a class="eshia-toc-link" href="./347-ch-347/"><span class="eshia-toc-num">347</span><span class="eshia-toc-title">अमल पर उभार</span></a></li>
     <li><a class="eshia-toc-link" href="./348-ch-348/"><span class="eshia-toc-num">348</span><span class="eshia-toc-title">लोगों के लिए नसीहतें</span></a></li>
     <li><a class="eshia-toc-link" href="./349-ch-349/"><span class="eshia-toc-num">349</span><span class="eshia-toc-title">बिदअतों का निषेध</span></a></li>
-    <li><a class="eshia-toc-link" href="./350-ch-350/"><span class="eshia-toc-num">350</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./350-ch-350/"><span class="eshia-toc-num">350</span><span class="eshia-toc-title">पवित्र क़ुरान</span></a></li>
     <li><a class="eshia-toc-link" href="./351-ch-351/"><span class="eshia-toc-num">351</span><span class="eshia-toc-title">ज़ुल्म की क़िस्में</span></a></li>
     <li><a class="eshia-toc-link" href="./352-ch-352/"><span class="eshia-toc-num">352</span><span class="eshia-toc-title">आज्ञापालन की अनिवार्यता</span></a></li>
     <li><a class="eshia-toc-link" href="./353-ch-353/"><span class="eshia-toc-num">353</span><span class="eshia-toc-title">177- और उनके (उन पर शांति हो) कलाम में से दो हकमों (मध्यस्थों) के विषय में</span></a></li>
@@ -407,8 +407,8 @@ hero:
     <li><a class="eshia-toc-link" href="./361-ch-361/"><span class="eshia-toc-num">361</span><span class="eshia-toc-title">अल्लाह एक है</span></a></li>
     <li><a class="eshia-toc-link" href="./362-ch-362/"><span class="eshia-toc-num">362</span><span class="eshia-toc-title">हम्द की ओर लौटना</span></a></li>
     <li><a class="eshia-toc-link" href="./363-ch-363/"><span class="eshia-toc-num">363</span><span class="eshia-toc-title">तक़वा की वसीयत</span></a></li>
-    <li><a class="eshia-toc-link" href="./364-ch-364/"><span class="eshia-toc-num">364</span><span class="eshia-toc-title">183- उनकी (उन पर शांति हो) एक ख़ुत्बे से, अल्लाह की सामर्थ्य में, पवित्र क़ुरान (the Holy Qur'an) की श्रेष्ठता में, और अल्लाह (सर्वोच्च) की तक़वा की वसीयत में</span></a></li>
-    <li><a class="eshia-toc-link" href="./365-ch-365/"><span class="eshia-toc-num">365</span><span class="eshia-toc-title">पवित्र क़ुरान (the Holy Qur'an) की श्रेष्ठता</span></a></li>
+    <li><a class="eshia-toc-link" href="./364-ch-364/"><span class="eshia-toc-num">364</span><span class="eshia-toc-title">183- उनकी (उन पर शांति हो) एक ख़ुत्बे से, अल्लाह की सामर्थ्य में, पवित्र क़ुरान की श्रेष्ठता में, और अल्लाह (सर्वोच्च) की तक़वा की वसीयत में</span></a></li>
+    <li><a class="eshia-toc-link" href="./365-ch-365/"><span class="eshia-toc-num">365</span><span class="eshia-toc-title">पवित्र क़ुरान की श्रेष्ठता</span></a></li>
     <li><a class="eshia-toc-link" href="./366-ch-366/"><span class="eshia-toc-num">366</span><span class="eshia-toc-title">तक़वा की वसीयत</span></a></li>
     <li><a class="eshia-toc-link" href="./367-ch-367/"><span class="eshia-toc-num">367</span><span class="eshia-toc-title">184- और उनके (उन पर शांति हो) कलाम में से, जो उन्होंने बरज बिन मिसहर ताई से कहा, जब उसने ऐसी जगह कहा जहाँ वे सुन लें: “फ़ैसला सिर्फ़ अल्लाह का है”, और वह ख़ारिजी था।</span></a></li>
     <li><a class="eshia-toc-link" href="./368-ch-368/"><span class="eshia-toc-num">368</span><span class="eshia-toc-title">185- और उनके (उन पर शांति हो) एक ख़ुत्बे में से, जिसमें वे अल्लाह (सर्वोच्च) की हम्द करते हैं, उसके रसूल की स्तुति करते हैं, और जानवरों की एक मख़लूक़ का वर्णन करते हैं।</span></a></li>
@@ -417,15 +417,15 @@ hero:
     <li><a class="eshia-toc-link" href="./371-ch-371/"><span class="eshia-toc-num">371</span><span class="eshia-toc-title">इनमें से जीव-जंतुओं की विभिन्न प्रजातियों की रचना के वर्णन में</span></a></li>
     <li><a class="eshia-toc-link" href="./372-ch-372/"><span class="eshia-toc-num">372</span><span class="eshia-toc-title">आकाश और ब्रह्मांड की रचना</span></a></li>
     <li><a class="eshia-toc-link" href="./373-ch-373/"><span class="eshia-toc-num">373</span><span class="eshia-toc-title">टिड्डी की रचना</span></a></li>
-    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- और तौहीद (tawhid) में उनके (उन पर शांति हो) एक ख़ुतबे से, और यह ख़ुतबा ज्ञान के मूल सिद्धांतों में से वह कुछ समेटता है जो कोई अन्य ख़ुतबा नहीं समेटता।</span></a></li>
+    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- और तौहीद में उनके (उन पर शांति हो) एक ख़ुतबे से, और यह ख़ुतबा ज्ञान के मूल सिद्धांतों में से वह कुछ समेटता है जो कोई अन्य ख़ुतबा नहीं समेटता।</span></a></li>
     <li><a class="eshia-toc-link" href="./375-ch-375/"><span class="eshia-toc-num">375</span><span class="eshia-toc-title">187- और उनका एक ख़ुत्बा (उन पर शांति हो), जो मलाहिम के उल्लेख में है</span></a></li>
     <li><a class="eshia-toc-link" href="./376-ch-376/"><span class="eshia-toc-num">376</span><span class="eshia-toc-title">188- और उनका एक कलाम (उन पर शांति हो), कुछ मामलों की वसीयत में</span></a></li>
     <li><a class="eshia-toc-link" href="./377-ch-377/"><span class="eshia-toc-num">377</span><span class="eshia-toc-title">तक़वा</span></a></li>
     <li><a class="eshia-toc-link" href="./378-ch-378/"><span class="eshia-toc-num">378</span><span class="eshia-toc-title">मृत्यु</span></a></li>
     <li><a class="eshia-toc-link" href="./379-ch-379/"><span class="eshia-toc-num">379</span><span class="eshia-toc-title">शीघ्र समाप्ति</span></a></li>
-    <li><a class="eshia-toc-link" href="./380-ch-380/"><span class="eshia-toc-num">380</span><span class="eshia-toc-title">189- और उनका एक कलाम (उन पर शांति हो), ईमान और हिजरत (Hijra) की अनिवार्यता के विषय में</span></a></li>
+    <li><a class="eshia-toc-link" href="./380-ch-380/"><span class="eshia-toc-num">380</span><span class="eshia-toc-title">189- और उनका एक कलाम (उन पर शांति हो), ईमान और हिजरत की अनिवार्यता के विषय में</span></a></li>
     <li><a class="eshia-toc-link" href="./381-ch-381/"><span class="eshia-toc-num">381</span><span class="eshia-toc-title">ईमान के प्रकार</span></a></li>
-    <li><a class="eshia-toc-link" href="./382-ch-382/"><span class="eshia-toc-num">382</span><span class="eshia-toc-title">हिजरत (Hijra) की अनिवार्यता</span></a></li>
+    <li><a class="eshia-toc-link" href="./382-ch-382/"><span class="eshia-toc-num">382</span><span class="eshia-toc-title">हिजरत की अनिवार्यता</span></a></li>
     <li><a class="eshia-toc-link" href="./383-ch-383/"><span class="eshia-toc-num">383</span><span class="eshia-toc-title">ईमान का सत्य</span></a></li>
     <li><a class="eshia-toc-link" href="./384-ch-384/"><span class="eshia-toc-num">384</span><span class="eshia-toc-title">वसी का ज्ञान</span></a></li>
     <li><a class="eshia-toc-link" href="./385-ch-385/"><span class="eshia-toc-num">385</span><span class="eshia-toc-title">190- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें वे अल्लाह की हम्द करते हैं, अपने नबी की प्रशंसा करते हैं, और तक़वा की नसीहत करते हैं</span></a></li>
@@ -462,11 +462,11 @@ hero:
     <li><a class="eshia-toc-link" href="./416-ch-416/"><span class="eshia-toc-num">416</span><span class="eshia-toc-title">नबी का प्रेषण</span></a></li>
     <li><a class="eshia-toc-link" href="./417-ch-417/"><span class="eshia-toc-num">417</span><span class="eshia-toc-title">ज़ुहद (वैराग्य) द्वारा उपदेश</span></a></li>
     <li><a class="eshia-toc-link" href="./418-ch-418/"><span class="eshia-toc-num">418</span><span class="eshia-toc-title">197- और उनके (उन पर शांति हो) कलाम से, जिसमें वे अपनी उस श्रेष्ठता की ओर ध्यान दिलाते हैं जिसके कारण उनका कथन, आदेश और निषेध स्वीकार्य है।</span></a></li>
-    <li><a class="eshia-toc-link" href="./419-ch-419/"><span class="eshia-toc-num">419</span><span class="eshia-toc-title">198- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें वे इस बात की ओर ध्यान दिलाते हैं कि अल्लाह का ज्ञान सूक्ष्मतम विवरणों को भी घेरे हुए है, फिर तक़वा पर उकसाते हैं, और इस्लाम तथा पवित्र क़ुरान (the Holy Qur'an) की श्रेष्ठता स्पष्ट करते हैं।</span></a></li>
+    <li><a class="eshia-toc-link" href="./419-ch-419/"><span class="eshia-toc-num">419</span><span class="eshia-toc-title">198- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें वे इस बात की ओर ध्यान दिलाते हैं कि अल्लाह का ज्ञान सूक्ष्मतम विवरणों को भी घेरे हुए है, फिर तक़वा पर उकसाते हैं, और इस्लाम तथा पवित्र क़ुरान की श्रेष्ठता स्पष्ट करते हैं।</span></a></li>
     <li><a class="eshia-toc-link" href="./420-ch-420/"><span class="eshia-toc-num">420</span><span class="eshia-toc-title">तक़वा की वसीयत</span></a></li>
     <li><a class="eshia-toc-link" href="./421-ch-421/"><span class="eshia-toc-num">421</span><span class="eshia-toc-title">इस्लाम की श्रेष्ठता</span></a></li>
     <li><a class="eshia-toc-link" href="./422-ch-422/"><span class="eshia-toc-num">422</span><span class="eshia-toc-title">महान रसूल</span></a></li>
-    <li><a class="eshia-toc-link" href="./423-ch-423/"><span class="eshia-toc-num">423</span><span class="eshia-toc-title">सम्मानित पवित्र क़ुरान (the Holy Qur'an)</span></a></li>
+    <li><a class="eshia-toc-link" href="./423-ch-423/"><span class="eshia-toc-num">423</span><span class="eshia-toc-title">सम्मानित पवित्र क़ुरान</span></a></li>
     <li><a class="eshia-toc-link" href="./424-ch-424/"><span class="eshia-toc-num">424</span><span class="eshia-toc-title">199- और उनके (उन पर शांति हो) कलाम में से, जिससे वे अपने साथियों को वसीयत करते थे</span></a></li>
     <li><a class="eshia-toc-link" href="./425-ch-425/"><span class="eshia-toc-num">425</span><span class="eshia-toc-title">नमाज़</span></a></li>
     <li><a class="eshia-toc-link" href="./426-ch-426/"><span class="eshia-toc-num">426</span><span class="eshia-toc-title">ज़कात</span></a></li>
@@ -482,7 +482,7 @@ hero:
     <li><a class="eshia-toc-link" href="./436-ch-436/"><span class="eshia-toc-num">436</span><span class="eshia-toc-title">207- और सफ़्फ़ीन के कुछ दिनों में उनका एक कथन (उन पर शांति हो), जब उन्होंने अपने पुत्र हसन (उन पर शांति हो) को युद्ध की ओर शीघ्रता करते देखा।</span></a></li>
     <li><a class="eshia-toc-link" href="./437-ch-437/"><span class="eshia-toc-num">437</span><span class="eshia-toc-title">208- और उनका एक कथन (उन पर शांति हो), जो उन्होंने उस समय कहा जब तहकीम के मामले में उनके साथी उनके विरुद्ध व्याकुल हो उठे।</span></a></li>
     <li><a class="eshia-toc-link" href="./438-ch-438/"><span class="eshia-toc-num">438</span><span class="eshia-toc-title">209- और बसरा में उनका एक कथन (उन पर शांति हो), जब वे अपने एक साथी अल-‘अला बिन ज़ियाद अल-हारिसी से मिलने गए, जो बीमार थे; तो जब उन्होंने उसके घर की विस्तीर्णता देखी, तो कहा:</span></a></li>
-    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- और उनका एक कथन (उन पर शांति हो), जब एक पूछने वाले ने उनसे बिद्अतों की हदीसों (hadith) के बारे में और लोगों के हाथों में जो ख़बरों का मतभेद है उसके बारे में पूछा; तो उन्होंने (उन पर शांति हो) कहा:</span></a></li>
+    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- और उनका एक कथन (उन पर शांति हो), जब एक पूछने वाले ने उनसे बिद्अतों की हदीसों के बारे में और लोगों के हाथों में जो ख़बरों का मतभेद है उसके बारे में पूछा; तो उन्होंने (उन पर शांति हो) कहा:</span></a></li>
     <li><a class="eshia-toc-link" href="./440-ch-440/"><span class="eshia-toc-num">440</span><span class="eshia-toc-title">मुनाफ़िक़</span></a></li>
     <li><a class="eshia-toc-link" href="./441-ch-441/"><span class="eshia-toc-num">441</span><span class="eshia-toc-title">भूल करने वाले</span></a></li>
     <li><a class="eshia-toc-link" href="./442-ch-442/"><span class="eshia-toc-num">442</span><span class="eshia-toc-title">शक-संदेह वाले लोग</span></a></li>
@@ -519,7 +519,7 @@ hero:
     <li><a class="eshia-toc-link" href="./473-ch-473/"><span class="eshia-toc-num">473</span><span class="eshia-toc-title">समय की बिगाड़</span></a></li>
     <li><a class="eshia-toc-link" href="./474-ch-474/"><span class="eshia-toc-num">474</span><span class="eshia-toc-title">234- और उनका (उन पर शांति हो) कलाम</span></a></li>
     <li><a class="eshia-toc-link" href="./475-ch-475/"><span class="eshia-toc-num">475</span><span class="eshia-toc-title">235- और उनका (उन पर शांति हो) वह कलाम जो उन्होंने अल्लाह के रसूल (उन पर और उनके परिवार पर शांति और आशीर्वाद) को ग़ुस्ल देने और उनकी तैयारी करते समय कहा।</span></a></li>
-    <li><a class="eshia-toc-link" href="./476-ch-476/"><span class="eshia-toc-num">476</span><span class="eshia-toc-title">236- और उनका (उन पर शांति हो) वह कलाम जिसमें उन्होंने अल्लाह के रसूल (उन पर और उनके परिवार पर शांति और आशीर्वाद) की हिजरत (Hijra) के बाद अपने हाल का और फिर उनसे जा मिलने का संक्षिप्त वर्णन किया।</span></a></li>
+    <li><a class="eshia-toc-link" href="./476-ch-476/"><span class="eshia-toc-num">476</span><span class="eshia-toc-title">236- और उनका (उन पर शांति हो) वह कलाम जिसमें उन्होंने अल्लाह के रसूल (उन पर और उनके परिवार पर शांति और आशीर्वाद) की हिजरत के बाद अपने हाल का और फिर उनसे जा मिलने का संक्षिप्त वर्णन किया।</span></a></li>
     <li><a class="eshia-toc-link" href="./477-ch-477/"><span class="eshia-toc-num">477</span><span class="eshia-toc-title">237- और उनका (उन पर शांति हो) ख़ुत्बा अमल में जल्दी करने के विषय में</span></a></li>
     <li><a class="eshia-toc-link" href="./478-ch-478/"><span class="eshia-toc-num">478</span><span class="eshia-toc-title">238- और उनका (उन पर शांति हो) कलाम दो हकमों के विषय में और अहले-शाम की निंदा में</span></a></li>
     <li><a class="eshia-toc-link" href="./479-ch-479/"><span class="eshia-toc-num">479</span><span class="eshia-toc-title">239- और उनके (उन पर शांति हो) एक ख़ुत्बे से, जिसमें वे मुहम्मद (उन पर और उनके परिवार पर शांति और आशीर्वाद) के अहल-ए-बैत (पैगंबर का परिवार) का उल्लेख करते हैं।</span></a></li>

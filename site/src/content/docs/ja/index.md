@@ -46,7 +46,7 @@ hero:
   <ol class="eshia-toc-grid">
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">ナフジュ・アル＝バラーガ</span></a></li>
     <li class="eshia-toc-major"><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">サイイド・シャリーフ・ラディーの序文</span></a></li>
-    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">信者の長 (Commander of the Faithful) (平安あれ)の説教</span></a></li>
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">信者の長 (平安あれ)の説教</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">1- 彼(平安あれ)の説教の一つ。そこでは天地の創造の初めとアーダムの創造が述べられ、巡礼についての言及があり、アッラーへの讃美、世界の創造、天使たちの創造、預言者たちの選定、預言者の派遣、聖クルアーン、そしてシャリーアの諸法が含まれている。</span></a></li>
     <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">世界の創造</span></a></li>
     <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">天使たちの創造</span></a></li>
@@ -83,7 +83,7 @@ hero:
     <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">18- 彼(平安あれ)の御言葉。法的見解における学者たちの意見相違を咎めるもの。その中で彼は私見の徒を咎め、宗教の諸事における裁定のことを聖クルアーンに委ねる。</span></a></li>
     <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">私見の徒への非難</span></a></li>
     <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">裁定は聖クルアーンに属する</span></a></li>
-    <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">19- 彼(平安あれ)の御言葉。クーファの説教壇上で説教していた折、アシュアス・ブン・カイスに対して述べたものである。彼(平安あれ)の言葉の中にある一節が出たとき、アシュアスがそれに割って入り、「信者の長 (Commander of the Faithful)よ、それはあなたに不利であって、あなたのためにはなりません」と言った。すると彼(平安あれ)は彼に視線を下ろし、こう言われた。</span></a></li>
+    <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">19- 彼(平安あれ)の御言葉。クーファの説教壇上で説教していた折、アシュアス・ブン・カイスに対して述べたものである。彼(平安あれ)の言葉の中にある一節が出たとき、アシュアスがそれに割って入り、「信者の長よ、それはあなたに不利であって、あなたのためにはなりません」と言った。すると彼(平安あれ)は彼に視線を下ろし、こう言われた。</span></a></li>
     <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">20- 彼(平安あれ)の御言葉。その中で彼は怠惰から離れるよう促し、アッラーへの逃避へと目覚めさせる。</span></a></li>
     <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">21―彼(平安あれ)の説教の一節であり、それは説諭と英知を集めた言葉である。</span></a></li>
     <li><a class="eshia-toc-link" href="./043-ch-043/"><span class="eshia-toc-num">43</span><span class="eshia-toc-title">22―彼(平安あれ)の説教の一節であり、偽誓者たちが彼への忠誠の誓いを破ったという知らせが彼に届いたときのものである。その中で彼は彼らの行いを非難し、ウスマーンの血の責任を彼らに負わせ、戦いによって彼らを脅かす。</span></a></li>
@@ -129,7 +129,7 @@ hero:
     <li><a class="eshia-toc-link" href="./083-ch-083/"><span class="eshia-toc-num">83</span><span class="eshia-toc-title">41- 彼(平安あれ)の説教から。そこでは彼(平安あれ)は裏切りを禁じ、それに対して警告している。</span></a></li>
     <li><a class="eshia-toc-link" href="./084-ch-084/"><span class="eshia-toc-num">84</span><span class="eshia-toc-title">42- 彼(平安あれ)の御言葉から。そこでは彼(平安あれ)は私欲に従うことと、この世における長い希望に対して警告している。</span></a></li>
     <li><a class="eshia-toc-link" href="./085-ch-085/"><span class="eshia-toc-num">85</span><span class="eshia-toc-title">43- 彼(平安あれ)の御言葉から。ジャリール・ブン・アブドゥッラー・アル＝バジャリーをムーアーウィヤのもとへ遣わした後、ムーアーウィヤがなお彼への忠誠の誓いに応じなかった際、仲間たちがシリアの民との戦いへの備えを勧めた時のものである。</span></a></li>
-    <li><a class="eshia-toc-link" href="./086-ch-086/"><span class="eshia-toc-num">86</span><span class="eshia-toc-title">44- 彼(平安あれ)の御言葉から。マスカラ・ブン・フバイラ・アッ＝シャイバーニーがムーアーウィヤのもとへ逃亡した時のものである。彼は信者の長 (Commander of the Faithful)(平安あれ)の代官からバヌー・ナージヤの捕虜を買い取り、彼らを解放していたが、金銭の返済を求められるとこれを裏切ってシリアへ逃げ去ったのである。</span></a></li>
+    <li><a class="eshia-toc-link" href="./086-ch-086/"><span class="eshia-toc-num">86</span><span class="eshia-toc-title">44- 彼(平安あれ)の御言葉から。マスカラ・ブン・フバイラ・アッ＝シャイバーニーがムーアーウィヤのもとへ逃亡した時のものである。彼は信者の長(平安あれ)の代官からバヌー・ナージヤの捕虜を買い取り、彼らを解放していたが、金銭の返済を求められるとこれを裏切ってシリアへ逃げ去ったのである。</span></a></li>
     <li><a class="eshia-toc-link" href="./087-ch-087/"><span class="eshia-toc-num">87</span><span class="eshia-toc-title">45- 彼(平安あれ)の説教から。これは断食明けの祭日に彼が行った長い説教の一部であり、その中で神を讃え、この世を貶めている。</span></a></li>
     <li><a class="eshia-toc-link" href="./088-ch-088/"><span class="eshia-toc-num">88</span><span class="eshia-toc-title">神への讃美</span></a></li>
     <li><a class="eshia-toc-link" href="./089-ch-089/"><span class="eshia-toc-num">89</span><span class="eshia-toc-title">この世への譴責</span></a></li>
@@ -150,14 +150,14 @@ hero:
     <li><a class="eshia-toc-link" href="./104-ch-104/"><span class="eshia-toc-num">104</span><span class="eshia-toc-title">57- 彼(平安あれ)の御言葉から、ある忌むべき人物の描写、そして次いで彼(平安あれ)自身の優越について</span></a></li>
     <li><a class="eshia-toc-link" href="./105-ch-105/"><span class="eshia-toc-num">105</span><span class="eshia-toc-title">58- 彼(平安あれ)の御言葉から、ハワーリジが仲裁を拒んで離脱し、「裁定は神のみにある」と呼号したときに彼らに語られたもの</span></a></li>
     <li><a class="eshia-toc-link" href="./106-ch-106/"><span class="eshia-toc-num">106</span><span class="eshia-toc-title">59- そして彼(平安あれ)は、ハワーリジとの戦いを決意されたとき、彼らがナフラワーンの橋を渡ったと言われると、こう仰せられた</span></a></li>
-    <li><a class="eshia-toc-link" href="./107-ch-107/"><span class="eshia-toc-num">107</span><span class="eshia-toc-title">60- そして彼(平安あれ)は、ハワーリジが殺されたとき、「信者の長 (Commander of the Faithful)よ、あの者たちは皆滅びましたか」と言われると、こう仰せられた</span></a></li>
+    <li><a class="eshia-toc-link" href="./107-ch-107/"><span class="eshia-toc-num">107</span><span class="eshia-toc-title">60- そして彼(平安あれ)は、ハワーリジが殺されたとき、「信者の長よ、あの者たちは皆滅びましたか」と言われると、こう仰せられた</span></a></li>
     <li><a class="eshia-toc-link" href="./108-ch-108/"><span class="eshia-toc-num">108</span><span class="eshia-toc-title">61- そして彼(平安あれ)は仰せられた</span></a></li>
     <li><a class="eshia-toc-link" href="./109-ch-109/"><span class="eshia-toc-num">109</span><span class="eshia-toc-title">62- 彼(平安あれ)の御言葉から、暗殺が危惧されたときのもの</span></a></li>
     <li><a class="eshia-toc-link" href="./110-ch-110/"><span class="eshia-toc-num">110</span><span class="eshia-toc-title">63- 彼(平安あれ)の説教から、この世の誘惑について警告されたもの</span></a></li>
     <li><a class="eshia-toc-link" href="./111-ch-111/"><span class="eshia-toc-num">111</span><span class="eshia-toc-title">64- 彼(平安あれ)の説教から、善き行いへの先んじることについて</span></a></li>
     <li><a class="eshia-toc-link" href="./112-ch-112/"><span class="eshia-toc-num">112</span><span class="eshia-toc-title">65- そして彼(平安あれ)の説教の一部。そこには神学に関する精妙な考究が含まれている。</span></a></li>
     <li><a class="eshia-toc-link" href="./113-ch-113/"><span class="eshia-toc-num">113</span><span class="eshia-toc-title">66- そして戦闘と戦い方の教示に関する彼(平安あれ)の言葉の一部。有名なところによれば、これはハリールの夜、あるいはシッフィーンにおける最初の交戦の際に、彼が仲間たちに語ったものである。</span></a></li>
-    <li><a class="eshia-toc-link" href="./114-ch-114/"><span class="eshia-toc-num">114</span><span class="eshia-toc-title">67- そして彼(平安あれ)の言葉の一部。人々が言うには、神の使徒(神の祝福と平安が彼とその家族に)の御逝去の後、サキーファの知らせが信者の長 (Commander of the Faithful)(平安あれ)のもとに届いたとき、彼(平安あれ)は言われた。「アンサールは何と言ったのか。」人々は言った。「彼らは、『われらから一人の統率者、汝らから一人の統率者を』と言いました。」彼(平安あれ)は言われた。</span></a></li>
+    <li><a class="eshia-toc-link" href="./114-ch-114/"><span class="eshia-toc-num">114</span><span class="eshia-toc-title">67- そして彼(平安あれ)の言葉の一部。人々が言うには、神の使徒(神の祝福と平安が彼とその家族に)の御逝去の後、サキーファの知らせが信者の長(平安あれ)のもとに届いたとき、彼(平安あれ)は言われた。「アンサールは何と言ったのか。」人々は言った。「彼らは、『われらから一人の統率者、汝らから一人の統率者を』と言いました。」彼(平安あれ)は言われた。</span></a></li>
     <li><a class="eshia-toc-link" href="./115-ch-115/"><span class="eshia-toc-num">115</span><span class="eshia-toc-title">68- そして彼(平安あれ)の言葉から、彼がムハンマド・イブン・アビー・バクルにエジプトを任じたときのこと。ところがその地は彼の手に負えなくなり、彼は殺された。</span></a></li>
     <li><a class="eshia-toc-link" href="./116-ch-116/"><span class="eshia-toc-num">116</span><span class="eshia-toc-title">69- そして彼(平安あれ)の言葉から、彼のある仲間たちを叱責したもの。</span></a></li>
     <li><a class="eshia-toc-link" href="./117-ch-117/"><span class="eshia-toc-num">117</span><span class="eshia-toc-title">70- そして彼(平安あれ)は、彼が打たれた日の早朝にこう言った。</span></a></li>
@@ -172,7 +172,7 @@ hero:
     <li><a class="eshia-toc-link" href="./126-ch-126/"><span class="eshia-toc-num">126</span><span class="eshia-toc-title">76- 彼(平安あれ)の説教の一つ。善行への励ましについて。</span></a></li>
     <li><a class="eshia-toc-link" href="./127-ch-127/"><span class="eshia-toc-num">127</span><span class="eshia-toc-title">77- 彼(平安あれ)の言葉の一つ。サイード・イブン・アル＝アースが彼の権利を拒んだ時のもの。</span></a></li>
     <li><a class="eshia-toc-link" href="./128-ch-128/"><span class="eshia-toc-num">128</span><span class="eshia-toc-title">78- 彼(平安あれ)が祈念に用いられた言葉の一つ。</span></a></li>
-    <li><a class="eshia-toc-link" href="./129-ch-129/"><span class="eshia-toc-num">129</span><span class="eshia-toc-title">79- 彼(平安あれ)の言葉の一つ。ハワーリジへの進軍を決意された時、ある仲間が彼(平安あれ)に、「信者の長 (Commander of the Faithful)よ、もしこの時刻に進軍なさるなら、星占いの知によれば、あなたの望みが果たされないことを恐れます」と言ったのに対して述べられたもの。</span></a></li>
+    <li><a class="eshia-toc-link" href="./129-ch-129/"><span class="eshia-toc-num">129</span><span class="eshia-toc-title">79- 彼(平安あれ)の言葉の一つ。ハワーリジへの進軍を決意された時、ある仲間が彼(平安あれ)に、「信者の長よ、もしこの時刻に進軍なさるなら、星占いの知によれば、あなたの望みが果たされないことを恐れます」と言ったのに対して述べられたもの。</span></a></li>
     <li><a class="eshia-toc-link" href="./130-ch-130/"><span class="eshia-toc-num">130</span><span class="eshia-toc-title">80- 彼(平安あれ)の説教の一つ。ラクダの戦いを終えた後、女たちの欠点を述べて彼女らを戒められたもの。</span></a></li>
     <li><a class="eshia-toc-link" href="./131-ch-131/"><span class="eshia-toc-num">131</span><span class="eshia-toc-title">81　彼(平安あれ)の言葉のうち、禁欲について述べたもの</span></a></li>
     <li><a class="eshia-toc-link" href="./132-ch-132/"><span class="eshia-toc-num">132</span><span class="eshia-toc-title">82　彼(平安あれ)の言葉のうち、この世のありさまを責めたもの</span></a></li>
@@ -207,7 +207,7 @@ hero:
     <li><a class="eshia-toc-link" href="./161-ch-161/"><span class="eshia-toc-num">161</span><span class="eshia-toc-title">そのうち、大地の性質と、水の上へのその敷き延べについて述べた箇所。</span></a></li>
     <li><a class="eshia-toc-link" href="./162-ch-162/"><span class="eshia-toc-num">162</span><span class="eshia-toc-title">祈願</span></a></li>
     <li><a class="eshia-toc-link" href="./163-ch-163/"><span class="eshia-toc-num">163</span><span class="eshia-toc-title">92- ウスマーン(神が彼を喜び給うように)が殺害された後、人々が彼(平安あれ)に忠誠の誓いを求めた際の、彼(平安あれ)の御言葉より</span></a></li>
-    <li><a class="eshia-toc-link" href="./164-ch-164/"><span class="eshia-toc-num">164</span><span class="eshia-toc-title">93- 彼(平安あれ)の説教より。その中で信者の長 (Commander of the Faithful)は自らの優越と知を示し、ウマイヤ家の騒乱を明らかにされる。</span></a></li>
+    <li><a class="eshia-toc-link" href="./164-ch-164/"><span class="eshia-toc-num">164</span><span class="eshia-toc-title">93- 彼(平安あれ)の説教より。その中で信者の長は自らの優越と知を示し、ウマイヤ家の騒乱を明らかにされる。</span></a></li>
     <li><a class="eshia-toc-link" href="./165-ch-165/"><span class="eshia-toc-num">165</span><span class="eshia-toc-title">94- 彼(平安あれ)の説教より。この中で彼はアッラー(至高なるお方)の御属性を述べ、次いで高貴なる神の使徒とその家族の優越を明らかにし、さらに人々に訓戒を与える。</span></a></li>
     <li><a class="eshia-toc-link" href="./166-ch-166/"><span class="eshia-toc-num">166</span><span class="eshia-toc-title">アッラー(至高なるお方)</span></a></li>
     <li><a class="eshia-toc-link" href="./167-ch-167/"><span class="eshia-toc-num">167</span><span class="eshia-toc-title">その中に、預言者たちの描写についての言葉がある。</span></a></li>
@@ -399,10 +399,10 @@ hero:
     <li><a class="eshia-toc-link" href="./353-ch-353/"><span class="eshia-toc-num">353</span><span class="eshia-toc-title">177- 彼(平安あれ)の御言葉のうち、二人の仲裁人の意味について</span></a></li>
     <li><a class="eshia-toc-link" href="./354-ch-354/"><span class="eshia-toc-num">354</span><span class="eshia-toc-title">178- 彼(平安あれ)の説教の一つ。証言と敬虔について。オスマーン殺害の後、彼のカリフ位初期にこれを述べたとも言われる。</span></a></li>
     <li><a class="eshia-toc-link" href="./355-ch-355/"><span class="eshia-toc-num">355</span><span class="eshia-toc-title">神とその使徒</span></a></li>
-    <li><a class="eshia-toc-link" href="./356-ch-356/"><span class="eshia-toc-num">356</span><span class="eshia-toc-title">179- 彼(平安あれ)の御言葉の一つ。ズアレブ・アル＝ヤマーニーが彼に尋ねて言った。「信者の長 (Commander of the Faithful)よ、あなたは御主を見られたのですか。」すると彼(平安あれ)は言った。「われが見えぬものを崇めるであろうか。」彼は言った。「では、どのようにご覧になるのですか。」彼(平安あれ)は言った。</span></a></li>
+    <li><a class="eshia-toc-link" href="./356-ch-356/"><span class="eshia-toc-num">356</span><span class="eshia-toc-title">179- 彼(平安あれ)の御言葉の一つ。ズアレブ・アル＝ヤマーニーが彼に尋ねて言った。「信者の長よ、あなたは御主を見られたのですか。」すると彼(平安あれ)は言った。「われが見えぬものを崇めるであろうか。」彼は言った。「では、どのようにご覧になるのですか。」彼(平安あれ)は言った。</span></a></li>
     <li><a class="eshia-toc-link" href="./357-ch-357/"><span class="eshia-toc-num">357</span><span class="eshia-toc-title">180- 彼(平安あれ)の説教の一つ。従わぬ仲間たちを責めるについて。</span></a></li>
-    <li><a class="eshia-toc-link" href="./358-ch-358/"><span class="eshia-toc-num">358</span><span class="eshia-toc-title">181- 彼(平安あれ)の御言葉から。彼(平安あれ)は、自分の仲間の一人を遣わして、ハワーリジに合流しようと企て、彼(平安あれ)を恐れていたクーファ軍の一団の事情を探らせた。その男が彼(平安あれ)のもとに戻ると、彼(平安あれ)は彼に言った。「彼らは安心して留まったのか、それとも臆して去ったのか。」男は言った。「いいえ、去りました、信者の長 (Commander of the Faithful)よ。」すると彼(平安あれ)は言った。</span></a></li>
-    <li><a class="eshia-toc-link" href="./359-ch-359/"><span class="eshia-toc-num">359</span><span class="eshia-toc-title">182- 彼(平安あれ)の説教から。ナウフ・アル＝バカーリーから伝えられた。彼は言った。「信者の長 (Commander of the Faithful)アリー(平安あれ)は、クーファにおいてこの説教を私たちに行った。そのとき彼は、ジャアダ・イブン・フバイラ・アル＝マフズーミーが彼のために据えた石の上に立っており、羊毛の胴衣をまとい、剣の帯は椰子繊維で、両足には椰子繊維の履物を履いていた。そしてその額は、あたかもラクダの膝のたこ のようであった。」そして彼(平安あれ)は言った。</span></a></li>
+    <li><a class="eshia-toc-link" href="./358-ch-358/"><span class="eshia-toc-num">358</span><span class="eshia-toc-title">181- 彼(平安あれ)の御言葉から。彼(平安あれ)は、自分の仲間の一人を遣わして、ハワーリジに合流しようと企て、彼(平安あれ)を恐れていたクーファ軍の一団の事情を探らせた。その男が彼(平安あれ)のもとに戻ると、彼(平安あれ)は彼に言った。「彼らは安心して留まったのか、それとも臆して去ったのか。」男は言った。「いいえ、去りました、信者の長よ。」すると彼(平安あれ)は言った。</span></a></li>
+    <li><a class="eshia-toc-link" href="./359-ch-359/"><span class="eshia-toc-num">359</span><span class="eshia-toc-title">182- 彼(平安あれ)の説教から。ナウフ・アル＝バカーリーから伝えられた。彼は言った。「信者の長アリー(平安あれ)は、クーファにおいてこの説教を私たちに行った。そのとき彼は、ジャアダ・イブン・フバイラ・アル＝マフズーミーが彼のために据えた石の上に立っており、羊毛の胴衣をまとい、剣の帯は椰子繊維で、両足には椰子繊維の履物を履いていた。そしてその額は、あたかもラクダの膝のたこのようであった。」そして彼(平安あれ)は言った。</span></a></li>
     <li><a class="eshia-toc-link" href="./360-ch-360/"><span class="eshia-toc-num">360</span><span class="eshia-toc-title">アッラーへの讃美と助け希求</span></a></li>
     <li><a class="eshia-toc-link" href="./361-ch-361/"><span class="eshia-toc-num">361</span><span class="eshia-toc-title">唯一なるアッラー</span></a></li>
     <li><a class="eshia-toc-link" href="./362-ch-362/"><span class="eshia-toc-num">362</span><span class="eshia-toc-title">賛美への回帰</span></a></li>
@@ -417,7 +417,7 @@ hero:
     <li><a class="eshia-toc-link" href="./371-ch-371/"><span class="eshia-toc-num">371</span><span class="eshia-toc-title">そのうちの一節は、種々の動物の創造の描写について</span></a></li>
     <li><a class="eshia-toc-link" href="./372-ch-372/"><span class="eshia-toc-num">372</span><span class="eshia-toc-title">天と宇宙の創造</span></a></li>
     <li><a class="eshia-toc-link" href="./373-ch-373/"><span class="eshia-toc-num">373</span><span class="eshia-toc-title">バッタの創造</span></a></li>
-    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- かれ(平安あれ)のタウヒード (tawhid)に関する説教の一つ。この説教は、他のいかなる説教も集めえないほどの知の根本諸原理を集めている。</span></a></li>
+    <li><a class="eshia-toc-link" href="./374-ch-374/"><span class="eshia-toc-num">374</span><span class="eshia-toc-title">186- かれ(平安あれ)のタウヒードに関する説教の一つ。この説教は、他のいかなる説教も集めえないほどの知の根本諸原理を集めている。</span></a></li>
     <li><a class="eshia-toc-link" href="./375-ch-375/"><span class="eshia-toc-num">375</span><span class="eshia-toc-title">187- 彼(平安あれ)の説教の一節であり、それは戦乱についての言及におけるものである。</span></a></li>
     <li><a class="eshia-toc-link" href="./376-ch-376/"><span class="eshia-toc-num">376</span><span class="eshia-toc-title">188- 彼(平安あれ)の説教の一節、いくつかの事柄についての遺言におけるものである。</span></a></li>
     <li><a class="eshia-toc-link" href="./377-ch-377/"><span class="eshia-toc-num">377</span><span class="eshia-toc-title">畏敬</span></a></li>
@@ -482,7 +482,7 @@ hero:
     <li><a class="eshia-toc-link" href="./436-ch-436/"><span class="eshia-toc-num">436</span><span class="eshia-toc-title">207- シッフィーンのある日の、かれ(平安あれ)の言葉。かれは、その子ハサン(平安あれ)が戦いへ急ぎ出るのを見たときのものである。</span></a></li>
     <li><a class="eshia-toc-link" href="./437-ch-437/"><span class="eshia-toc-num">437</span><span class="eshia-toc-title">208- かれ(平安あれ)の言葉。仲裁の件で仲間たちがかれに対して動揺したときに述べたものである。</span></a></li>
     <li><a class="eshia-toc-link" href="./438-ch-438/"><span class="eshia-toc-num">438</span><span class="eshia-toc-title">209- バスラにおけるかれ(平安あれ)の言葉。かれは仲間の一人であるアラー・ブン・ズィヤード・アル＝ハーリスィーを見舞うために彼のもとを訪ね、その家の広さを見て言った。</span></a></li>
-    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- かれ(平安あれ)の言葉。ある問い手が、革新にまつわるハディース (hadith)と、人々の手にある伝承の相違について尋ねたとき、かれ(平安あれ)はこう言った。</span></a></li>
+    <li><a class="eshia-toc-link" href="./439-ch-439/"><span class="eshia-toc-num">439</span><span class="eshia-toc-title">210- かれ(平安あれ)の言葉。ある問い手が、革新にまつわるハディースと、人々の手にある伝承の相違について尋ねたとき、かれ(平安あれ)はこう言った。</span></a></li>
     <li><a class="eshia-toc-link" href="./440-ch-440/"><span class="eshia-toc-num">440</span><span class="eshia-toc-title">偽信者たち</span></a></li>
     <li><a class="eshia-toc-link" href="./441-ch-441/"><span class="eshia-toc-num">441</span><span class="eshia-toc-title">誤る者たち</span></a></li>
     <li><a class="eshia-toc-link" href="./442-ch-442/"><span class="eshia-toc-num">442</span><span class="eshia-toc-title">疑念の徒</span></a></li>
@@ -524,8 +524,8 @@ hero:
     <li><a class="eshia-toc-link" href="./478-ch-478/"><span class="eshia-toc-num">478</span><span class="eshia-toc-title">238- 彼(平安あれ)の御言葉から、二人の仲裁人の件、およびシャームの人々への非難について</span></a></li>
     <li><a class="eshia-toc-link" href="./479-ch-479/"><span class="eshia-toc-num">479</span><span class="eshia-toc-title">239- 彼(平安あれ)の説教の一節。その中でムハンマドの家族(神の祝福と平安が彼とその家族に)に言及される。</span></a></li>
     <li><a class="eshia-toc-link" href="./480-ch-480/"><span class="eshia-toc-num">480</span><span class="eshia-toc-title">240- 彼(平安あれ)の言葉。アブドゥッラー・イブン・アッバースに語られたものである。彼がウスマーンから、包囲されていたウスマーンのもとへ使いを携えて来たとき、ウスマーンはその中で、ヤンブウにある自分の財産のもとへ出て行くよう彼に求めた。それは、人々がカリフ制について彼の名を呼び立てるのを鎮めさせるためであった。此前にも同じことを求めていた後のことであった。すると彼(平安あれ)は言った。</span></a></li>
-    <li><a class="eshia-toc-link" href="./481-ch-481/"><span class="eshia-toc-num">481</span><span class="eshia-toc-title">241- 彼(平安あれ)の言葉。その中で彼は companions をジハードへと促した。</span></a></li>
-    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./482-ch-482/"><span class="eshia-toc-num">482</span><span class="eshia-toc-title">信者の長 (Commander of the Faithful)(平安あれ)の書簡</span></a></li>
+    <li><a class="eshia-toc-link" href="./481-ch-481/"><span class="eshia-toc-num">481</span><span class="eshia-toc-title">241- 彼(平安あれ)の言葉。その中で彼は仲間をジハードへと促した。</span></a></li>
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./482-ch-482/"><span class="eshia-toc-num">482</span><span class="eshia-toc-title">信者の長(平安あれ)の書簡</span></a></li>
     <li><a class="eshia-toc-link" href="./483-ch-483/"><span class="eshia-toc-num">483</span><span class="eshia-toc-title">1- 彼(平安あれ)がクーファの人々へ宛てた書簡の一つ</span></a></li>
     <li><a class="eshia-toc-link" href="./484-ch-484/"><span class="eshia-toc-num">484</span><span class="eshia-toc-title">2- バスラ開城後、彼(平安あれ)が彼らに宛てた書簡の一つ</span></a></li>
     <li><a class="eshia-toc-link" href="./485-ch-485/"><span class="eshia-toc-num">485</span><span class="eshia-toc-title">3- 彼(平安あれ)がその裁判官シュライフ・イブン・アル＝ハーリスに宛てた書簡の一つ</span></a></li>
@@ -545,7 +545,7 @@ hero:
     <li><a class="eshia-toc-link" href="./499-ch-499/"><span class="eshia-toc-num">499</span><span class="eshia-toc-title">17――ムーアーウィヤ からの書簡への返答として、彼 (平安あれ) がムーアーウィヤ へ送った書簡の一部。</span></a></li>
     <li><a class="eshia-toc-link" href="./500-ch-500/"><span class="eshia-toc-num">500</span><span class="eshia-toc-title">18――彼 (平安あれ) が、そのバスラ総督であったイブン・アッバース に宛てた書簡の一部。</span></a></li>
     <li><a class="eshia-toc-link" href="./501-ch-501/"><span class="eshia-toc-num">501</span><span class="eshia-toc-title">19――彼 (平安あれ) が、その代官の一人に宛てた書簡の一部。</span></a></li>
-    <li><a class="eshia-toc-link" href="./502-ch-502/"><span class="eshia-toc-num">502</span><span class="eshia-toc-title">20- 彼(平安あれ)からズィヤード・イブン・アビーヒへの書簡。彼は、バスラにおける彼(平安あれ)の代官アブドゥッラー・イブン・アッバースの代理であった。当時アブドゥッラーは、信者の長 (Commander of the Faithful)(平安あれ)の代官として、バスラおよびアフワーズ、ファールス、キルマーンその他の諸地方を管掌していた。</span></a></li>
+    <li><a class="eshia-toc-link" href="./502-ch-502/"><span class="eshia-toc-num">502</span><span class="eshia-toc-title">20- 彼(平安あれ)からズィヤード・イブン・アビーヒへの書簡。彼は、バスラにおける彼(平安あれ)の代官アブドゥッラー・イブン・アッバースの代理であった。当時アブドゥッラーは、信者の長(平安あれ)の代官として、バスラおよびアフワーズ、ファールス、キルマーンその他の諸地方を管掌していた。</span></a></li>
     <li><a class="eshia-toc-link" href="./503-ch-503/"><span class="eshia-toc-num">503</span><span class="eshia-toc-title">21- 彼(平安あれ)からズィヤードへのまた別の書簡。</span></a></li>
     <li><a class="eshia-toc-link" href="./504-ch-504/"><span class="eshia-toc-num">504</span><span class="eshia-toc-title">22- 彼(平安あれ)からアブドゥッラー・イブン・アッバース(アッラー(至高なるお方)が彼に慈悲を与え給うように)への書簡。アブドゥッラーはこう言っていた。「神の使徒(神の祝福と平安が彼とその家族に)の言葉の後に、この言葉ほど私の益となった言葉はない。」</span></a></li>
     <li><a class="eshia-toc-link" href="./505-ch-505/"><span class="eshia-toc-num">505</span><span class="eshia-toc-title">23- 彼(平安あれ)の言葉から。イブン・ムルジム(アッラーの呪いあれ)が彼を打った際、死の前に遺言として述べたものである。</span></a></li>
@@ -584,7 +584,7 @@ hero:
     <li><a class="eshia-toc-link" href="./538-ch-538/"><span class="eshia-toc-num">538</span><span class="eshia-toc-title">51――彼 (平安あれ) から租税徴収の役人たちへの書簡より</span></a></li>
     <li><a class="eshia-toc-link" href="./539-ch-539/"><span class="eshia-toc-num">539</span><span class="eshia-toc-title">52――彼 (平安あれ) から諸地域の長官たちへの、礼拝に関する書簡より</span></a></li>
     <li><a class="eshia-toc-link" href="./540-ch-540/"><span class="eshia-toc-num">540</span><span class="eshia-toc-title">53　彼(平安あれ)がアシュタール・ナハイーに宛てて書いた書簡の一つ。エジプトおよびその諸管轄地域の総督として彼を任じた時のものであり、それはその地の総督ムハンマド・イブン・アビー・バクルの情勢が動揺した時であった。これは彼(平安あれ)が記した中で最も長い布告であり、美徳を最も広く集めたものである。</span></a></li>
-    <li><a class="eshia-toc-link" href="./541-ch-541/"><span class="eshia-toc-num">541</span><span class="eshia-toc-title">54――彼(平安あれ)の書簡の一つ、タルハおよびズバイル宛て(イムラーン・ブン・フサイン・アル＝フザーイーを通じて)。アブー・ジャアファル・アル＝イスカーフィーが、その著『信者の長 (Commander of the Faithful)(平安あれ)の美徳に関する諸篇の書』においてこれを記している。</span></a></li>
+    <li><a class="eshia-toc-link" href="./541-ch-541/"><span class="eshia-toc-num">541</span><span class="eshia-toc-title">54――彼(平安あれ)の書簡の一つ、タルハおよびズバイル宛て(イムラーン・ブン・フサイン・アル＝フザーイーを通じて)。アブー・ジャアファル・アル＝イスカーフィーが、その著『信者の長(平安あれ)の美徳に関する諸篇の書』においてこれを記している。</span></a></li>
     <li><a class="eshia-toc-link" href="./542-ch-542/"><span class="eshia-toc-num">542</span><span class="eshia-toc-title">55――彼(平安あれ)の書簡の一つ、ムーアーウィヤ宛て</span></a></li>
     <li><a class="eshia-toc-link" href="./543-ch-543/"><span class="eshia-toc-num">543</span><span class="eshia-toc-title">56－彼(平安あれ)の遺訓から。シュライフ・イブン・ハーニーをシリアへの前衛の長に任じた際に、彼に遺したものである。</span></a></li>
     <li><a class="eshia-toc-link" href="./544-ch-544/"><span class="eshia-toc-num">544</span><span class="eshia-toc-title">57－彼(平安あれ)の書簡から。メディナからバスラへ向かう途上でクーファの人々に宛てて記したものである。</span></a></li>
@@ -610,7 +610,7 @@ hero:
     <li><a class="eshia-toc-link" href="./564-ch-564/"><span class="eshia-toc-num">564</span><span class="eshia-toc-title">77- 彼(平安あれ)の遺訓のうち、ハワーリジに対する論証のためにアブドゥッラー・ブン・アル＝アッバースを遣わした際のもの</span></a></li>
     <li><a class="eshia-toc-link" href="./565-ch-565/"><span class="eshia-toc-num">565</span><span class="eshia-toc-title">78- 彼(平安あれ)の書簡のうち、二人の仲裁人の件についてアブー・ムーサー・アル＝アシュアリーへの返答として記されたもの。サイード・ブン・ヤフヤー・アル＝ウマウィーが『遠征の書』においてこれを記している。</span></a></li>
     <li><a class="eshia-toc-link" href="./566-ch-566/"><span class="eshia-toc-num">566</span><span class="eshia-toc-title">79- 彼(平安あれ)がカリフに就任した際に、諸軍の長官たちへ記した書簡のうち</span></a></li>
-    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./567-ch-567/"><span class="eshia-toc-num">567</span><span class="eshia-toc-title">信者の長 (Commander of the Faithful)(平安あれ)の格言</span></a></li>
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./567-ch-567/"><span class="eshia-toc-num">567</span><span class="eshia-toc-title">信者の長(平安あれ)の格言</span></a></li>
     <li><a class="eshia-toc-link" href="./568-ch-568/"><span class="eshia-toc-num">568</span><span class="eshia-toc-title">1-</span></a></li>
     <li><a class="eshia-toc-link" href="./569-ch-569/"><span class="eshia-toc-num">569</span><span class="eshia-toc-title">2-</span></a></li>
     <li><a class="eshia-toc-link" href="./570-ch-570/"><span class="eshia-toc-num">570</span><span class="eshia-toc-title">3-</span></a></li>
