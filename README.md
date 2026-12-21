@@ -28,14 +28,30 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Source language | Arabic (`ar`) |
 | Author | جمعی از راویان |
 | Volumes | 1 |
-| Chapters | 421 |
-| Paragraphs | 2,133 |
-| Footnote references | 0 |
-| Original print pages | 1 |
-| Words | 88,752 |
-| Languages in this repository | `ar` |
+| Chapters | 1,058 |
+| Paragraphs | 1,110 |
+| Footnote references | 202 |
+| Original print pages | 675 |
+| Words | 87,433 |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/ar/book.json`, the single source of truth for every build.
+
+## Translations
+
+- `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fa` (Persian) — on branch `lang/fa`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
+
+Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
 ## Builds
 
